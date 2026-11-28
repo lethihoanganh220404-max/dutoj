@@ -24,7 +24,7 @@
     <span class="nut-mo" onclick="this.nextElementSibling.style.display='block'; this.style.display='none';">
       {{ _('Mở gợi ý') }}
     </span>
-    <div class="noi-dung-an">{{ muc1 }}</div>
+    <div class="noi-dung-an">{{ muc1|markdown|reference|str|safe }}</div>
   </div>
   {% endif %}
 
@@ -34,7 +34,7 @@
     <span class="nut-mo" onclick="this.nextElementSibling.style.display='block'; this.style.display='none';">
       {{ _('Mở gợi ý') }}
     </span>
-    <div class="noi-dung-an">{{ muc2 }}</div>
+    <div class="noi-dung-an">{{ muc2|markdown|reference|str|safe }}</div>
   </div>
   {% endif %}
 {% endif %}
