@@ -59,3 +59,5 @@ data.json
 *.bak
 data_intro.json
 *.cses-backup
+cuu-tu-server/
+*.sql
