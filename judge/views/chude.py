@@ -94,7 +94,7 @@ def build_stages(types, by_type, solved, lang="vi"):
         short, name = names[lang]
         cards = []
         for code, desc in topics:
-            t = types.get(MA_SANG_DB.get(code, code))
+            t = types.get(code) or types.get(MA_SANG_DB.get(code, code))
             num += 1
             if t is None:
                 # Chua co bai cho chu de nay
