@@ -2343,3 +2343,12 @@ handler500 = "judge.views.error.error500"
 
 if "impersonate" in settings.INSTALLED_APPS:
     urlpatterns.append(re_path(r"^impersonate/", include("impersonate.urls")))
+
+# BKOJ_TOPIC_ROUTES: trang lộ trình luyện tập theo chủ đề
+from django.urls import path as _bk_path
+from judge.views.chude import chu_de as _bk_chu_de
+
+urlpatterns = [
+    _bk_path("", _bk_chu_de, name="bk_trang_chu"),
+    _bk_path("chu-de/", _bk_chu_de, name="bk_chu_de"),
+] + urlpatterns

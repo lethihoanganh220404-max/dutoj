@@ -1,0 +1,14 @@
+{
+ "bitmask": "Bitmask",
+ "brute-force": "Brute Force",
+ "combinatorics": "Combinatorics",
+ "data-structures": "Data Structures",
+ "dynamic-programming": "Dynamic Programming",
+ "graph-theory": "Graph Theory",
+ "greedy": "Greedy",
+ "implementation": "Implementation",
+ "introductory": "Introductory",
+ "math": "Math",
+ "sorting-searching": "Sorting & Searching",
+ "strings": "Strings"
+}
