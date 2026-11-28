@@ -1,0 +1,11280 @@
+{
+ "cc00007": {
+  "name": "Trips",
+  "tags": [
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc00008": {
+  "name": "Phone Numbers",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc00010": {
+  "name": "Minimum Integer",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00015": {
+  "name": "Restore Permutation",
+  "tags": [
+   "binary search",
+   "data structures",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00016": {
+  "name": "Optimal Subsequences (Easy Version)",
+  "tags": [
+   "data structures",
+   "greedy"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam"
+  ]
+ },
+ "cc00021": {
+  "name": "Minimum Euler Cycle",
+  "tags": [
+   "constructive algorithms",
+   "graphs",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "dothi",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00023": {
+  "name": "Reading Books (easy version)",
+  "tags": [
+   "data structures",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00024": {
+  "name": "Bad Triangle",
+  "tags": [
+   "geometry",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00025": {
+  "name": "Putting Bricks in the Wall",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00027": {
+  "name": "Euclid's nightmare",
+  "tags": [
+   "bitmasks",
+   "dfs and similar",
+   "dsu",
+   "graphs",
+   "greedy",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi",
+   "ctdl",
+   "thamlam",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc00031": {
+  "name": "Wizards and Demonstration",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc00033": {
+  "name": "Equation",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00035": {
+  "name": "Ancient Prophesy",
+  "tags": [
+   "brute force",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00036": {
+  "name": "Cows and Poker Game",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc00037": {
+  "name": "Context Advertising",
+  "tags": [
+   "dp",
+   "two pointers"
+  ],
+  "topics": [
+   "qhd",
+   "haicontro"
+  ]
+ },
+ "cc00040": {
+  "name": "New Year Candles",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00041": {
+  "name": "Multiplication Table",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00043": {
+  "name": "Cola",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00046": {
+  "name": "A and B and Compilation Errors",
+  "tags": [
+   "data structures",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc00047": {
+  "name": "Woodcutters",
+  "tags": [
+   "dp",
+   "greedy"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam"
+  ]
+ },
+ "cc00050": {
+  "name": "Bulbs",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc00052": {
+  "name": "Rebus",
+  "tags": [
+   "constructive algorithms",
+   "expression parsing",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc00054": {
+  "name": "Lucky Tickets",
+  "tags": [
+   "binary search",
+   "data structures",
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "sapxep",
+   "haicontro"
+  ]
+ },
+ "cc00055": {
+  "name": "Bottles",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc00057": {
+  "name": "A Serial Killer",
+  "tags": [
+   "brute force",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau",
+   "coban"
+  ]
+ },
+ "cc00058": {
+  "name": "Memory Manager",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00061": {
+  "name": "Bark to Unlock",
+  "tags": [
+   "brute force",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau",
+   "coban"
+  ]
+ },
+ "cc00062": {
+  "name": "Credit Card",
+  "tags": [
+   "data structures",
+   "dp",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "qhd",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00063": {
+  "name": "Garden",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc00064": {
+  "name": "Run For Your Prize",
+  "tags": [
+   "brute force",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc00066": {
+  "name": "Post Lamps",
+  "tags": [
+   "brute force",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc00110": {
+  "name": "Vectors",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00111": {
+  "name": "Elections",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc00114": {
+  "name": "Compression",
+  "tags": [
+   "dp",
+   "implementation",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "qhd",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00115": {
+  "name": "Nastya Is Buying Lunch",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00116": {
+  "name": "Reverse a Substring",
+  "tags": [
+   "implementation",
+   "sortings",
+   "strings"
+  ],
+  "topics": [
+   "sapxep",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00118": {
+  "name": "Submarine in the Rybinsk Sea (hard edition)",
+  "tags": [
+   "combinatorics",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "tohop",
+   "sohoc"
+  ]
+ },
+ "cc00120": {
+  "name": "Stones",
+  "tags": [
+   "brute force",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc00127": {
+  "name": "Common Subsequence",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc00133": {
+  "name": "Win or Freeze",
+  "tags": [
+   "games",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00135": {
+  "name": "Ancient Berland Hieroglyphs",
+  "tags": [
+   "two pointers"
+  ],
+  "topics": [
+   "haicontro"
+  ]
+ },
+ "cc00136": {
+  "name": "Let's Watch Football",
+  "tags": [
+   "binary search",
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc00137": {
+  "name": "k-String",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00138": {
+  "name": "King's Path",
+  "tags": [
+   "dfs and similar",
+   "graphs",
+   "hashing",
+   "shortest paths"
+  ],
+  "topics": [
+   "dothi",
+   "xau",
+   "duongdi"
+  ]
+ },
+ "cc00139": {
+  "name": "Games",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc00142": {
+  "name": "Helpful Maths",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "xau",
+   "coban"
+  ]
+ },
+ "cc00144": {
+  "name": "Bear and Raspberry",
+  "tags": [
+   "brute force",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00146": {
+  "name": "Kitahara Haruki's Gift",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc00147": {
+  "name": "Civilization",
+  "tags": [
+   "dfs and similar",
+   "dp",
+   "dsu",
+   "ternary search",
+   "trees"
+  ],
+  "topics": [
+   "dothi",
+   "qhd",
+   "ctdl",
+   "chatnhiphan",
+   "cay"
+  ]
+ },
+ "cc00148": {
+  "name": "Initial Bet",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00151": {
+  "name": "ZgukistringZ",
+  "tags": [
+   "brute force",
+   "constructive algorithms",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00152": {
+  "name": "Weakness and Poorness",
+  "tags": [
+   "ternary search"
+  ],
+  "topics": [
+   "chatnhiphan"
+  ]
+ },
+ "cc00153": {
+  "name": "Chat Server's Outgoing Traffic",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00156": {
+  "name": "Game of Robots",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00157": {
+  "name": "Swaps in Permutation",
+  "tags": [
+   "dfs and similar",
+   "dsu",
+   "math"
+  ],
+  "topics": [
+   "dothi",
+   "ctdl",
+   "sohoc"
+  ]
+ },
+ "cc00159": {
+  "name": "Road to Cinema",
+  "tags": [
+   "binary search",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00162": {
+  "name": "Fake NP",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc00163": {
+  "name": "Office Keys",
+  "tags": [
+   "binary search",
+   "brute force",
+   "dp",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "qhd",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00165": {
+  "name": "High Cry",
+  "tags": [
+   "binary search",
+   "bitmasks",
+   "combinatorics",
+   "data structures",
+   "divide and conquer"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "tohop",
+   "ctdl",
+   "cayphandoan"
+  ]
+ },
+ "cc00168": {
+  "name": "Data Center Maintenance",
+  "tags": [
+   "dfs and similar",
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc00169": {
+  "name": "Two-gram",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "coban"
+  ]
+ },
+ "cc00215": {
+  "name": "Reach Median",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00216": {
+  "name": "Item World",
+  "tags": [
+   "brute force",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc00217": {
+  "name": "Maximum Distance",
+  "tags": [
+   "dsu",
+   "graphs",
+   "shortest paths",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "dothi",
+   "duongdi",
+   "sapxep"
+  ]
+ },
+ "cc00222": {
+  "name": "Keanu Reeves",
+  "tags": [
+   "strings"
+  ],
+  "topics": [
+   "xau"
+  ]
+ },
+ "cc00223": {
+  "name": "XORinacci",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00224": {
+  "name": "Math Problem",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00225": {
+  "name": "Squares",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00226": {
+  "name": "Modulo Equality",
+  "tags": [
+   "brute force",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "sapxep"
+  ]
+ },
+ "cc00229": {
+  "name": "Level Statistics",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00232": {
+  "name": "Multiples of Length",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc00233": {
+  "name": "Rescue Nibel!",
+  "tags": [
+   "combinatorics",
+   "data structures",
+   "sortings"
+  ],
+  "topics": [
+   "tohop",
+   "ctdl",
+   "sapxep"
+  ]
+ },
+ "cc00241": {
+  "name": "Pixels",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00242": {
+  "name": "LCM Challenge",
+  "tags": [
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00243": {
+  "name": "Roads not only in Berland",
+  "tags": [
+   "dsu",
+   "graphs",
+   "trees"
+  ],
+  "topics": [
+   "ctdl",
+   "dothi",
+   "cay"
+  ]
+ },
+ "cc00245": {
+  "name": "White, Black and White Again",
+  "tags": [
+   "combinatorics",
+   "number theory"
+  ],
+  "topics": [
+   "tohop",
+   "sohoc"
+  ]
+ },
+ "cc00248": {
+  "name": "Maze",
+  "tags": [
+   "dfs and similar"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc00249": {
+  "name": "What Has Dirichlet Got to Do with That?",
+  "tags": [
+   "dp",
+   "games"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc00253": {
+  "name": "Treasure",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00254": {
+  "name": "Arthur and Questions",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math",
+   "ternary search"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "chatnhiphan",
+   "mang"
+  ]
+ },
+ "cc00263": {
+  "name": "Car Repair Shop",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00264": {
+  "name": "Ilya and tic-tac-toe game",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc00267": {
+  "name": "Mister B and Book Reading",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc00268": {
+  "name": "Math Show",
+  "tags": [
+   "brute force",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc00270": {
+  "name": "Chess For Three",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc00274": {
+  "name": "Micro-World",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00319": {
+  "name": "Vasya and Good Sequences",
+  "tags": [
+   "bitmasks",
+   "dp"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd"
+  ]
+ },
+ "cc00324": {
+  "name": "Parity Alternated Deletions",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "coban"
+  ]
+ },
+ "cc00325": {
+  "name": "Remainder",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00329": {
+  "name": "The Football Season",
+  "tags": [
+   "brute force",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc00331": {
+  "name": "Fadi and LCM",
+  "tags": [
+   "brute force",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc00333": {
+  "name": "Make k Equal",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00336": {
+  "name": "Cyclic Permutations",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "graphs",
+   "math"
+  ],
+  "topics": [
+   "tohop",
+   "qhd",
+   "dothi",
+   "sohoc"
+  ]
+ },
+ "cc00343": {
+  "name": "Discounts",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00344": {
+  "name": "Name",
+  "tags": [
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc00347": {
+  "name": "Unsorting Array",
+  "tags": [
+   "brute force",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "sapxep"
+  ]
+ },
+ "cc00351": {
+  "name": "Mafia",
+  "tags": [
+   "binary search",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc00352": {
+  "name": "Fox Dividing Cheese",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00357": {
+  "name": "Fight the Monster",
+  "tags": [
+   "binary search",
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc00358": {
+  "name": "Fox And Jumping",
+  "tags": [
+   "bitmasks",
+   "brute force",
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc00360": {
+  "name": "Equivalent Strings",
+  "tags": [
+   "divide and conquer",
+   "hashing",
+   "sortings",
+   "strings"
+  ],
+  "topics": [
+   "cayphandoan",
+   "xau",
+   "sapxep"
+  ]
+ },
+ "cc00362": {
+  "name": "The Best Gift",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00363": {
+  "name": "Again Twenty Five!",
+  "tags": [
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00369": {
+  "name": "Mice",
+  "tags": [
+   "greedy",
+   "two pointers"
+  ],
+  "topics": [
+   "thamlam",
+   "haicontro"
+  ]
+ },
+ "cc00371": {
+  "name": "An impassioned circulation of affection",
+  "tags": [
+   "brute force",
+   "dp",
+   "strings",
+   "two pointers"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "xau",
+   "haicontro"
+  ]
+ },
+ "cc00374": {
+  "name": "Restoration of string",
+  "tags": [
+   "constructive algorithms",
+   "graphs",
+   "implementation"
+  ],
+  "topics": [
+   "dothi",
+   "mang"
+  ]
+ },
+ "cc00375": {
+  "name": "Colorful Points",
+  "tags": [
+   "data structures",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00376": {
+  "name": "Friends Meeting",
+  "tags": [
+   "brute force",
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc00377": {
+  "name": "Guard Duty (medium)",
+  "tags": [
+   "binary search",
+   "dp",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "qhd",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00422": {
+  "name": "Coins and Queries",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00424": {
+  "name": "Interstellar battle",
+  "tags": [
+   "math",
+   "probabilities",
+   "trees"
+  ],
+  "topics": [
+   "sohoc",
+   "tohop",
+   "cay"
+  ]
+ },
+ "cc00425": {
+  "name": "Cloud Computing",
+  "tags": [
+   "data structures",
+   "greedy"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam"
+  ]
+ },
+ "cc00427": {
+  "name": "Magic Stones",
+  "tags": [
+   "constructive algorithms",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc00428": {
+  "name": "Good String",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00430": {
+  "name": "Serge and Dining Room",
+  "tags": [
+   "binary search",
+   "data structures",
+   "graph matchings",
+   "greedy",
+   "implementation",
+   "math",
+   "trees"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "luong",
+   "thamlam",
+   "sohoc",
+   "cay",
+   "mang"
+  ]
+ },
+ "cc00432": {
+  "name": "Swords",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00437": {
+  "name": "CopyCopyCopyCopyCopy",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "coban"
+  ]
+ },
+ "cc00439": {
+  "name": "Shovels and Swords",
+  "tags": [
+   "binary search",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc00445": {
+  "name": "Two chandeliers",
+  "tags": [
+   "binary search",
+   "brute force",
+   "chinese remainder theorem",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc00446": {
+  "name": "Armchairs",
+  "tags": [
+   "dp",
+   "flows",
+   "graph matchings",
+   "greedy"
+  ],
+  "topics": [
+   "qhd",
+   "luong",
+   "thamlam"
+  ]
+ },
+ "cc00448": {
+  "name": "Educational Game",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00449": {
+  "name": "Checkout Assistant",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc00451": {
+  "name": "Cupboards",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc00452": {
+  "name": "Dima and Sequence",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00454": {
+  "name": "Psychos in a Line",
+  "tags": [
+   "data structures",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "mang"
+  ]
+ },
+ "cc00456": {
+  "name": "Dima and Trap Graph",
+  "tags": [
+   "binary search",
+   "data structures",
+   "dfs and similar",
+   "dsu",
+   "shortest paths",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "dothi",
+   "duongdi",
+   "haicontro"
+  ]
+ },
+ "cc00457": {
+  "name": "Blinds",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc00458": {
+  "name": "Repaintings",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00459": {
+  "name": "The Child and Toy",
+  "tags": [
+   "graphs",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "dothi",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00460": {
+  "name": "Road Problem",
+  "tags": [
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc00461": {
+  "name": "Friends and Presents",
+  "tags": [
+   "binary search",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sohoc"
+  ]
+ },
+ "cc00464": {
+  "name": "Case of Matryoshkas",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00468": {
+  "name": "Image Preview",
+  "tags": [
+   "binary search",
+   "brute force",
+   "dp",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "qhd",
+   "haicontro"
+  ]
+ },
+ "cc00474": {
+  "name": "Anastasia and pebbles",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00476": {
+  "name": "Key races",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00478": {
+  "name": "Vasya and Types",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00482": {
+  "name": "The Number Games",
+  "tags": [
+   "data structures",
+   "greedy",
+   "trees"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "cay"
+  ]
+ },
+ "cc00527": {
+  "name": "Stages",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "coban"
+  ]
+ },
+ "cc00529": {
+  "name": "Cashier",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00532": {
+  "name": "Technogoblet of Fire",
+  "tags": [
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc00533": {
+  "name": "Crazy Diamond",
+  "tags": [
+   "constructive algorithms",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc00537": {
+  "name": "TV Subscriptions (Easy Version)",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00538": {
+  "name": "Too Many Segments (easy version)",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00539": {
+  "name": "Lexicography",
+  "tags": [
+   "constructive algorithms",
+   "strings"
+  ],
+  "topics": [
+   "xau"
+  ]
+ },
+ "cc00543": {
+  "name": "Board Moves",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00544": {
+  "name": "01 Game",
+  "tags": [
+   "games"
+  ],
+  "topics": []
+ },
+ "cc00545": {
+  "name": "Multiples of Length",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc00546": {
+  "name": "Queue",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00548": {
+  "name": "Find The Array",
+  "tags": [
+   "bitmasks",
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc00549": {
+  "name": "Escape",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00551": {
+  "name": "PriceFixed",
+  "tags": [
+   "binary search",
+   "greedy",
+   "implementation",
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "sapxep",
+   "haicontro",
+   "mang"
+  ]
+ },
+ "cc00552": {
+  "name": "Rank List",
+  "tags": [
+   "binary search",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc00553": {
+  "name": "AlgoRace",
+  "tags": [
+   "dp",
+   "shortest paths"
+  ],
+  "topics": [
+   "qhd",
+   "duongdi"
+  ]
+ },
+ "cc00555": {
+  "name": "Cycles",
+  "tags": [
+   "binary search",
+   "constructive algorithms",
+   "graphs",
+   "greedy"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "dothi",
+   "thamlam"
+  ]
+ },
+ "cc00557": {
+  "name": "Painting Eggs",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc00558": {
+  "name": "Strange Addition",
+  "tags": [
+   "brute force",
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc00559": {
+  "name": "Oh Sweet Beaverette",
+  "tags": [
+   "data structures",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "sapxep"
+  ]
+ },
+ "cc00561": {
+  "name": "Maze",
+  "tags": [
+   "dfs and similar"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc00563": {
+  "name": "Bug in Code",
+  "tags": [
+   "binary search",
+   "data structures",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "sapxep"
+  ]
+ },
+ "cc00564": {
+  "name": "Suffix Structures",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00565": {
+  "name": "Hamsters and Tigers",
+  "tags": [
+   "two pointers"
+  ],
+  "topics": [
+   "haicontro"
+  ]
+ },
+ "cc00566": {
+  "name": "Vanya and Computer Game",
+  "tags": [
+   "binary search",
+   "implementation",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sohoc",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc00572": {
+  "name": "Ebony and Ivory",
+  "tags": [
+   "brute force",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc00579": {
+  "name": "Field expansion",
+  "tags": [
+   "brute force",
+   "dp",
+   "meet-in-the-middle"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd"
+  ]
+ },
+ "cc00581": {
+  "name": "Luba And The Ticket",
+  "tags": [
+   "brute force",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00632": {
+  "name": "Russian Roulette",
+  "tags": [
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00633": {
+  "name": "Fun with Integers",
+  "tags": [
+   "dfs and similar",
+   "graphs",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "dothi",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00634": {
+  "name": "The Fair Nut and String",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "implementation"
+  ],
+  "topics": [
+   "tohop",
+   "qhd",
+   "mang"
+  ]
+ },
+ "cc00637": {
+  "name": "Neko Finds Grapes",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc00640": {
+  "name": "Winnie-the-Pooh and honey",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00641": {
+  "name": "Dawid and Bags of Candies",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "coban"
+  ]
+ },
+ "cc00643": {
+  "name": "Shawarma Tent",
+  "tags": [
+   "brute force",
+   "geometry",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00645": {
+  "name": "Recommendations",
+  "tags": [
+   "data structures",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00647": {
+  "name": "Yet Another Yet Another Task",
+  "tags": [
+   "data structures",
+   "dp",
+   "implementation",
+   "two pointers"
+  ],
+  "topics": [
+   "ctdl",
+   "qhd",
+   "haicontro",
+   "mang"
+  ]
+ },
+ "cc00649": {
+  "name": "Digits Permutations",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00651": {
+  "name": "Kids Seating",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00657": {
+  "name": "Dynasty Puzzles",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc00660": {
+  "name": "Cycle in Graph",
+  "tags": [
+   "dfs and similar",
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc00663": {
+  "name": "Palindrome",
+  "tags": [
+   "constructive algorithms",
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc00664": {
+  "name": "Dima and Text Messages",
+  "tags": [
+   "brute force",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau"
+  ]
+ },
+ "cc00665": {
+  "name": "Sereja and Dima",
+  "tags": [
+   "greedy",
+   "implementation",
+   "two pointers"
+  ],
+  "topics": [
+   "thamlam",
+   "haicontro",
+   "coban"
+  ]
+ },
+ "cc00668": {
+  "name": "Count Good Substrings",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00669": {
+  "name": "Captain Marmot",
+  "tags": [
+   "brute force",
+   "geometry"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc00671": {
+  "name": "Pluses everywhere",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "tohop",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc00675": {
+  "name": "Guess the Permutation",
+  "tags": [
+   "constructive algorithms"
+  ],
+  "topics": []
+ },
+ "cc00676": {
+  "name": "Three-dimensional Turtle Super Computer",
+  "tags": [
+   "brute force",
+   "dfs and similar",
+   "graphs"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi"
+  ]
+ },
+ "cc00679": {
+  "name": "Memory and Scores",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "tohop",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc00680": {
+  "name": "Epidemic in Monstropolis",
+  "tags": [
+   "constructive algorithms",
+   "dp",
+   "greedy",
+   "two pointers"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam",
+   "haicontro"
+  ]
+ },
+ "cc00682": {
+  "name": "Pupils Redistribution",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00686": {
+  "name": "Search for Pretty Integers",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "coban"
+  ]
+ },
+ "cc00689": {
+  "name": "Points on the line",
+  "tags": [
+   "brute force",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00690": {
+  "name": "Resource Distribution",
+  "tags": [
+   "binary search",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc00737": {
+  "name": "Appending Mex",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00738": {
+  "name": "Divisor Subtraction",
+  "tags": [
+   "implementation",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00745": {
+  "name": "Lucky Permutation",
+  "tags": [
+   "brute force",
+   "combinatorics",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "tohop",
+   "sohoc"
+  ]
+ },
+ "cc00749": {
+  "name": "Kuroni and Simple Strings",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "strings",
+   "two pointers"
+  ],
+  "topics": [
+   "thamlam",
+   "xau",
+   "haicontro"
+  ]
+ },
+ "cc00752": {
+  "name": "Ternary Logic",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00753": {
+  "name": "Omkar and Infinity Clock",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc00756": {
+  "name": "Glass Half Spilled",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc00761": {
+  "name": "Number of Triplets",
+  "tags": [
+   "binary search",
+   "brute force"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui"
+  ]
+ },
+ "cc00764": {
+  "name": "Boys and Girls",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00765": {
+  "name": "New Problem",
+  "tags": [
+   "brute force",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau"
+  ]
+ },
+ "cc00766": {
+  "name": "Array",
+  "tags": [
+   "brute force",
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc00769": {
+  "name": "Counting Kangaroos is Fun",
+  "tags": [
+   "binary search",
+   "greedy",
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "sapxep",
+   "haicontro"
+  ]
+ },
+ "cc00772": {
+  "name": "Kolya and Tandem Repeat",
+  "tags": [
+   "brute force",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00773": {
+  "name": "No to Palindromes!",
+  "tags": [
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc00774": {
+  "name": "BerSU Ball",
+  "tags": [
+   "dfs and similar",
+   "dp",
+   "graph matchings",
+   "greedy",
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "dothi",
+   "qhd",
+   "luong",
+   "thamlam",
+   "sapxep",
+   "haicontro"
+  ]
+ },
+ "cc00775": {
+  "name": "Game",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00776": {
+  "name": "Quasi Binary",
+  "tags": [
+   "constructive algorithms",
+   "dp",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00781": {
+  "name": "Bear and Displayed Friends",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00782": {
+  "name": "Bear and Tower of Cubes",
+  "tags": [
+   "binary search",
+   "dp",
+   "greedy"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "qhd",
+   "thamlam"
+  ]
+ },
+ "cc00784": {
+  "name": "Hidden Word",
+  "tags": [
+   "brute force",
+   "constructive algorithms",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00785": {
+  "name": "Servers",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00787": {
+  "name": "Naming Company",
+  "tags": [
+   "games",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00789": {
+  "name": "Leha and another game about graph",
+  "tags": [
+   "constructive algorithms",
+   "data structures",
+   "dfs and similar",
+   "dp",
+   "graphs"
+  ],
+  "topics": [
+   "ctdl",
+   "dothi",
+   "qhd"
+  ]
+ },
+ "cc00790": {
+  "name": "Tests Renumeration",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00791": {
+  "name": "Cubes for Masha",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc00792": {
+  "name": "African Crossword",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00795": {
+  "name": "Pencils and Boxes",
+  "tags": [
+   "binary search",
+   "data structures",
+   "dp",
+   "greedy",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "qhd",
+   "thamlam",
+   "haicontro"
+  ]
+ },
+ "cc00844": {
+  "name": "Lucky String",
+  "tags": [
+   "constructive algorithms",
+   "strings"
+  ],
+  "topics": [
+   "xau"
+  ]
+ },
+ "cc00846": {
+  "name": "Minimum Array",
+  "tags": [
+   "binary search",
+   "data structures",
+   "greedy"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "thamlam"
+  ]
+ },
+ "cc00847": {
+  "name": "Very Interesting Game",
+  "tags": [
+   "brute force",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc00849": {
+  "name": "The Number of Products",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "implementation"
+  ],
+  "topics": [
+   "tohop",
+   "qhd",
+   "mang"
+  ]
+ },
+ "cc00851": {
+  "name": "Yet Another Division Into Teams",
+  "tags": [
+   "dp",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00859": {
+  "name": "Unshuffling a Deck",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00864": {
+  "name": "Hometask",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00865": {
+  "name": "Encrypting Messages",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc00867": {
+  "name": "Little Elephant and Shifts",
+  "tags": [
+   "data structures"
+  ],
+  "topics": [
+   "ctdl"
+  ]
+ },
+ "cc00868": {
+  "name": "Log Stream Analysis",
+  "tags": [
+   "binary search",
+   "brute force",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc00869": {
+  "name": "Greenhouse Effect",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc00873": {
+  "name": "Good Number",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00882": {
+  "name": "Kefa and Dishes",
+  "tags": [
+   "bitmasks",
+   "dp"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd"
+  ]
+ },
+ "cc00884": {
+  "name": "Guest From the Past",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc00889": {
+  "name": "Alyona and flowers",
+  "tags": [
+   "constructive algorithms"
+  ],
+  "topics": []
+ },
+ "cc00890": {
+  "name": "Taymyr is calling you",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc00900": {
+  "name": "Help Chef Gerasim",
+  "tags": [
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc00944": {
+  "name": "Codehorses T-shirts",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00945": {
+  "name": "Weakened Common Divisor",
+  "tags": [
+   "brute force",
+   "greedy",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc00946": {
+  "name": "Interstellar battle",
+  "tags": [
+   "math",
+   "probabilities",
+   "trees"
+  ],
+  "topics": [
+   "sohoc",
+   "tohop",
+   "cay"
+  ]
+ },
+ "cc00947": {
+  "name": "Array Without Local Maximums",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc00951": {
+  "name": "Increasing Subsequence (hard version)",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00953": {
+  "name": "MP3",
+  "tags": [
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "sapxep",
+   "haicontro"
+  ]
+ },
+ "cc00958": {
+  "name": "Correct Solution?",
+  "tags": [
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc00959": {
+  "name": "Present",
+  "tags": [
+   "binary search",
+   "bitmasks",
+   "constructive algorithms",
+   "data structures",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "ctdl",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc00960": {
+  "name": "Yet Another Counting Problem",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc00961": {
+  "name": "Ehab and Prefix MEXs",
+  "tags": [
+   "brute force",
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc00967": {
+  "name": "Martian Clock",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc00969": {
+  "name": "I_love_%username%",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc00971": {
+  "name": "Jumping on Walls",
+  "tags": [
+   "shortest paths"
+  ],
+  "topics": [
+   "duongdi"
+  ]
+ },
+ "cc00972": {
+  "name": "Little Elephant and Problem",
+  "tags": [
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc00973": {
+  "name": "Restoring Table",
+  "tags": [
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc00974": {
+  "name": "Multithreading",
+  "tags": [
+   "data structures",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00976": {
+  "name": "Ants",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc00977": {
+  "name": "Bubble Sort Graph",
+  "tags": [
+   "binary search",
+   "data structures",
+   "dp"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "qhd"
+  ]
+ },
+ "cc00979": {
+  "name": "Fox and Card Game",
+  "tags": [
+   "games",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc00982": {
+  "name": "Pashmak and Buses",
+  "tags": [
+   "combinatorics",
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "tohop",
+   "sohoc"
+  ]
+ },
+ "cc00983": {
+  "name": "Long Jumps",
+  "tags": [
+   "binary search",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc00986": {
+  "name": "Kyoya and Colored Balls",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "tohop",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc00991": {
+  "name": "Bear and Game",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc00993": {
+  "name": "Anatoly and Cockroaches",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc01005": {
+  "name": "Cards and Joy",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc01049": {
+  "name": "Tree Constructing",
+  "tags": [
+   "constructive algorithms",
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc01052": {
+  "name": "Garbage Disposal",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc01055": {
+  "name": "Playlist",
+  "tags": [
+   "brute force",
+   "data structures",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "ctdl",
+   "sapxep"
+  ]
+ },
+ "cc01056": {
+  "name": "A pile of stones",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc01057": {
+  "name": "Chunga-Changa",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01059": {
+  "name": "Numerical Sequence (easy version)",
+  "tags": [
+   "binary search",
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc01061": {
+  "name": "Measuring Lengths in Baden",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01062": {
+  "name": "Cut and Paste",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01068": {
+  "name": "Arrays Sum",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01069": {
+  "name": "Carrots for Rabbits",
+  "tags": [
+   "binary search",
+   "data structures",
+   "greedy",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "thamlam",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc01074": {
+  "name": "Trace",
+  "tags": [
+   "geometry",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc01075": {
+  "name": "Educational Game",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc01076": {
+  "name": "Deletion of Repeats",
+  "tags": [
+   "greedy",
+   "hashing",
+   "string suffix structures"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc01078": {
+  "name": "Chilly Willy",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01084": {
+  "name": "Vasya the Architect",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01087": {
+  "name": "TCMCF+++",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc01088": {
+  "name": "Diverse Permutation",
+  "tags": [
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc01091": {
+  "name": "Case of Fugitive",
+  "tags": [
+   "data structures",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc01092": {
+  "name": "Once Again...",
+  "tags": [
+   "constructive algorithms",
+   "dp",
+   "matrices"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc01093": {
+  "name": "More Cowbell",
+  "tags": [
+   "binary search",
+   "greedy"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam"
+  ]
+ },
+ "cc01096": {
+  "name": "Nicholas and Permutation",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc01097": {
+  "name": "Young Physicist",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01101": {
+  "name": "Masha and geometric depression",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01103": {
+  "name": "The number on the board",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc01104": {
+  "name": "Salazar Slytherin's Locket",
+  "tags": [
+   "bitmasks",
+   "dp"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd"
+  ]
+ },
+ "cc01105": {
+  "name": "Interesting Game",
+  "tags": [
+   "dp",
+   "games",
+   "math"
+  ],
+  "topics": [
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc01106": {
+  "name": "Swapping Characters",
+  "tags": [
+   "brute force",
+   "hashing",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc01108": {
+  "name": "Castle Defense",
+  "tags": [
+   "binary search",
+   "data structures",
+   "greedy",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "thamlam",
+   "haicontro"
+  ]
+ },
+ "cc01154": {
+  "name": "Death Note",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc01155": {
+  "name": "Testing Pants for Sadness",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01156": {
+  "name": "Math",
+  "tags": [
+   "greedy",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01157": {
+  "name": "The Fair Nut and Elevator",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc01159": {
+  "name": "Birthday",
+  "tags": [
+   "binary search",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc01160": {
+  "name": "Number of Components",
+  "tags": [
+   "combinatorics",
+   "data structures",
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "tohop",
+   "ctdl",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc01162": {
+  "name": "Tokitsukaze and Enhancement",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc01164": {
+  "name": "Lucky Transformation",
+  "tags": [
+   "strings"
+  ],
+  "topics": [
+   "xau"
+  ]
+ },
+ "cc01166": {
+  "name": "Suits",
+  "tags": [
+   "brute force",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01172": {
+  "name": "Wallpaper",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01180": {
+  "name": "Non-Secret Cypher",
+  "tags": [
+   "two pointers"
+  ],
+  "topics": [
+   "haicontro"
+  ]
+ },
+ "cc01181": {
+  "name": "Numbers",
+  "tags": [
+   "combinatorics",
+   "dp"
+  ],
+  "topics": [
+   "tohop",
+   "qhd"
+  ]
+ },
+ "cc01183": {
+  "name": "Squares",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "coban"
+  ]
+ },
+ "cc01187": {
+  "name": "Compartments",
+  "tags": [
+   "combinatorics",
+   "constructive algorithms",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "tohop",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc01189": {
+  "name": "Team",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc01190": {
+  "name": "Tricky Function",
+  "tags": [
+   "data structures",
+   "divide and conquer",
+   "geometry"
+  ],
+  "topics": [
+   "ctdl",
+   "cayphandoan"
+  ]
+ },
+ "cc01191": {
+  "name": "Sort the Array",
+  "tags": [
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc01192": {
+  "name": "Keyboard",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc01197": {
+  "name": "Wilbur and Points",
+  "tags": [
+   "combinatorics",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "tohop",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc01202": {
+  "name": "Memory and Trident",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc01204": {
+  "name": "Bash's Big Day",
+  "tags": [
+   "greedy",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01206": {
+  "name": "Fake News (easy)",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "coban"
+  ]
+ },
+ "cc01213": {
+  "name": "Watering System",
+  "tags": [
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc01214": {
+  "name": "Open Communication",
+  "tags": [
+   "bitmasks",
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc01259": {
+  "name": "Palindromic Twist",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc01261": {
+  "name": "Treasure Island",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc01263": {
+  "name": "Parity",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01264": {
+  "name": "Double Happiness",
+  "tags": [
+   "brute force",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc01265": {
+  "name": "The minimal unique substring",
+  "tags": [
+   "constructive algorithms",
+   "math",
+   "strings"
+  ],
+  "topics": [
+   "sohoc",
+   "xau"
+  ]
+ },
+ "cc01267": {
+  "name": "City Day",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01272": {
+  "name": "Anu Has a Function",
+  "tags": [
+   "brute force",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01273": {
+  "name": "Pair of Topics",
+  "tags": [
+   "binary search",
+   "data structures",
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "sapxep",
+   "haicontro"
+  ]
+ },
+ "cc01274": {
+  "name": "Alternating Subsequence",
+  "tags": [
+   "dp",
+   "greedy",
+   "two pointers"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam",
+   "haicontro"
+  ]
+ },
+ "cc01281": {
+  "name": "Four Segments",
+  "tags": [
+   "brute force",
+   "constructive algorithms",
+   "geometry",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01283": {
+  "name": "Suspects",
+  "tags": [
+   "constructive algorithms",
+   "data structures",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "mang"
+  ]
+ },
+ "cc01285": {
+  "name": "About Bacteria",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01286": {
+  "name": "Olympiad",
+  "tags": [
+   "binary search",
+   "greedy",
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "sapxep",
+   "haicontro"
+  ]
+ },
+ "cc01287": {
+  "name": "Increase and Decrease",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01288": {
+  "name": "Secret",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01293": {
+  "name": "Fox and Minimal path",
+  "tags": [
+   "bitmasks",
+   "constructive algorithms",
+   "graphs",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01296": {
+  "name": "Event Dates",
+  "tags": [
+   "greedy",
+   "meet-in-the-middle",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc01299": {
+  "name": "Right Triangles",
+  "tags": [
+   "combinatorics"
+  ],
+  "topics": [
+   "tohop"
+  ]
+ },
+ "cc01305": {
+  "name": "Infinite Sequence",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01306": {
+  "name": "One Bomb",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01307": {
+  "name": "Solitaire",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc01310": {
+  "name": "Weird journey",
+  "tags": [
+   "combinatorics",
+   "constructive algorithms",
+   "dfs and similar",
+   "dsu",
+   "graphs"
+  ],
+  "topics": [
+   "tohop",
+   "dothi",
+   "ctdl"
+  ]
+ },
+ "cc01314": {
+  "name": "Short Program",
+  "tags": [
+   "bitmasks",
+   "constructive algorithms"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc01316": {
+  "name": "Stairs and Elevators",
+  "tags": [
+   "binary search"
+  ],
+  "topics": [
+   "chatnhiphan"
+  ]
+ },
+ "cc01317": {
+  "name": "String Typing",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc01319": {
+  "name": "Die Roll",
+  "tags": [
+   "math",
+   "probabilities"
+  ],
+  "topics": [
+   "sohoc",
+   "tohop"
+  ]
+ },
+ "cc01363": {
+  "name": "Intense Heat",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01364": {
+  "name": "Mouse Hunt",
+  "tags": [
+   "dfs and similar",
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc01365": {
+  "name": "Space Formula",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc01368": {
+  "name": "Jongmah",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc01369": {
+  "name": "Detective Book",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01371": {
+  "name": "Tolik and His Uncle",
+  "tags": [
+   "constructive algorithms"
+  ],
+  "topics": []
+ },
+ "cc01372": {
+  "name": "Welfare State",
+  "tags": [
+   "binary search",
+   "brute force",
+   "data structures",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "ctdl",
+   "sapxep"
+  ]
+ },
+ "cc01376": {
+  "name": "Suffix Three",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc01386": {
+  "name": "Going Home",
+  "tags": [
+   "brute force",
+   "hashing",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "xau",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01390": {
+  "name": "World Football Cup",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01391": {
+  "name": "Two Strings",
+  "tags": [
+   "data structures",
+   "dp",
+   "strings"
+  ],
+  "topics": [
+   "ctdl",
+   "qhd",
+   "xau"
+  ]
+ },
+ "cc01393": {
+  "name": "Dima and Friends",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01394": {
+  "name": "Greg and Friends",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "graphs",
+   "shortest paths"
+  ],
+  "topics": [
+   "tohop",
+   "qhd",
+   "dothi",
+   "duongdi"
+  ]
+ },
+ "cc01398": {
+  "name": "Chess",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01401": {
+  "name": "Prime Problem",
+  "tags": [
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01402": {
+  "name": "Counterexample",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01403": {
+  "name": "Amr and Music",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc01405": {
+  "name": "Case of Fake Numbers",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc01408": {
+  "name": "Block Towers",
+  "tags": [
+   "brute force",
+   "greedy",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01410": {
+  "name": "Tree Construction",
+  "tags": [
+   "data structures",
+   "trees"
+  ],
+  "topics": [
+   "ctdl",
+   "cay"
+  ]
+ },
+ "cc01414": {
+  "name": "Table Tennis Game 2",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01418": {
+  "name": "Helga Hufflepuff's Cup",
+  "tags": [
+   "dp",
+   "trees"
+  ],
+  "topics": [
+   "qhd",
+   "cay"
+  ]
+ },
+ "cc01419": {
+  "name": "Trains",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01420": {
+  "name": "Boxes Packing",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc01423": {
+  "name": "Perfect Groups",
+  "tags": [
+   "dp",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc01424": {
+  "name": "How many trees?",
+  "tags": [
+   "combinatorics",
+   "divide and conquer",
+   "dp"
+  ],
+  "topics": [
+   "tohop",
+   "cayphandoan",
+   "qhd"
+  ]
+ },
+ "cc01468": {
+  "name": "Romaji",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "coban"
+  ]
+ },
+ "cc01474": {
+  "name": "Two Shuffled Sequences",
+  "tags": [
+   "constructive algorithms",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc01475": {
+  "name": "Polycarp Training",
+  "tags": [
+   "data structures",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc01476": {
+  "name": "Heidi and the Turing Test (Easy)",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01477": {
+  "name": "Print a 1337-string...",
+  "tags": [
+   "combinatorics",
+   "constructive algorithms",
+   "math",
+   "strings"
+  ],
+  "topics": [
+   "tohop",
+   "sohoc",
+   "xau"
+  ]
+ },
+ "cc01478": {
+  "name": "The Light Square",
+  "tags": [
+   "2-sat",
+   "dfs and similar",
+   "greedy"
+  ],
+  "topics": [
+   "dothi",
+   "thamlam"
+  ]
+ },
+ "cc01480": {
+  "name": "Beautiful Sequence",
+  "tags": [
+   "brute force",
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc01481": {
+  "name": "Dr. Evil Underscores",
+  "tags": [
+   "bitmasks",
+   "brute force",
+   "dfs and similar",
+   "divide and conquer",
+   "dp",
+   "greedy",
+   "strings",
+   "trees"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi",
+   "cayphandoan",
+   "qhd",
+   "thamlam",
+   "xau",
+   "cay"
+  ]
+ },
+ "cc01483": {
+  "name": "Dreamoon Likes Coloring",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01484": {
+  "name": "Orac and LCM",
+  "tags": [
+   "data structures",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "ctdl",
+   "sohoc"
+  ]
+ },
+ "cc01486": {
+  "name": "505",
+  "tags": [
+   "bitmasks",
+   "brute force",
+   "constructive algorithms",
+   "dp",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc01494": {
+  "name": "Cubes",
+  "tags": [
+   "binary search",
+   "dp",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "qhd",
+   "haicontro"
+  ]
+ },
+ "cc01495": {
+  "name": "Little Elephant and Interval",
+  "tags": [
+   "binary search",
+   "combinatorics",
+   "dp"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "tohop",
+   "qhd"
+  ]
+ },
+ "cc01497": {
+  "name": "Points on Line",
+  "tags": [
+   "binary search",
+   "combinatorics",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "tohop",
+   "haicontro"
+  ]
+ },
+ "cc01499": {
+  "name": "Winner",
+  "tags": [
+   "hashing",
+   "implementation"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc01500": {
+  "name": "Square and Rectangles",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01501": {
+  "name": "Apple Tree",
+  "tags": [
+   "dfs and similar",
+   "number theory",
+   "trees"
+  ],
+  "topics": [
+   "dothi",
+   "sohoc",
+   "cay"
+  ]
+ },
+ "cc01502": {
+  "name": "Hamburgers",
+  "tags": [
+   "binary search",
+   "brute force"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui"
+  ]
+ },
+ "cc01504": {
+  "name": "Guess a number!",
+  "tags": [
+   "greedy",
+   "implementation",
+   "two pointers"
+  ],
+  "topics": [
+   "thamlam",
+   "haicontro",
+   "mang"
+  ]
+ },
+ "cc01507": {
+  "name": "Strip",
+  "tags": [
+   "binary search",
+   "data structures",
+   "dp",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "qhd",
+   "haicontro"
+  ]
+ },
+ "cc01510": {
+  "name": "Gerald and Giant Chess",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "tohop",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc01512": {
+  "name": "Load Balancing",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01513": {
+  "name": "Moore's Law",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01515": {
+  "name": "Bear and Five Cards",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc01518": {
+  "name": "New Roads",
+  "tags": [
+   "constructive algorithms",
+   "graphs",
+   "trees"
+  ],
+  "topics": [
+   "dothi",
+   "cay"
+  ]
+ },
+ "cc01526": {
+  "name": "World Cup",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01528": {
+  "name": "Switches and Lamps",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01572": {
+  "name": "Photo of The Sky",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc01573": {
+  "name": "Packets",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01574": {
+  "name": "Dark Assembly",
+  "tags": [
+   "brute force",
+   "probabilities"
+  ],
+  "topics": [
+   "quaylui",
+   "tohop"
+  ]
+ },
+ "cc01578": {
+  "name": "Prefix Sum Primes",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01583": {
+  "name": "Prime Permutation",
+  "tags": [
+   "implementation",
+   "number theory",
+   "strings"
+  ],
+  "topics": [
+   "sohoc",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc01584": {
+  "name": "Equation",
+  "tags": [
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc01585": {
+  "name": "Even But Not Even",
+  "tags": [
+   "greedy",
+   "math",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "xau"
+  ]
+ },
+ "cc01586": {
+  "name": "WeirdSort",
+  "tags": [
+   "dfs and similar",
+   "sortings"
+  ],
+  "topics": [
+   "dothi",
+   "sapxep"
+  ]
+ },
+ "cc01587": {
+  "name": "Kate and imperfection",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math",
+   "number theory",
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "sapxep",
+   "haicontro",
+   "mang"
+  ]
+ },
+ "cc01588": {
+  "name": "Simple Polygon Embedding",
+  "tags": [
+   "binary search",
+   "geometry",
+   "math",
+   "ternary search"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sohoc"
+  ]
+ },
+ "cc01589": {
+  "name": "Required Remainder",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01590": {
+  "name": "Power Sequence",
+  "tags": [
+   "brute force",
+   "math",
+   "number theory",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc01594": {
+  "name": "Sum of Cubes",
+  "tags": [
+   "binary search",
+   "brute force",
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc01597": {
+  "name": "Wizards and Huge Prize",
+  "tags": [
+   "dp",
+   "math",
+   "probabilities"
+  ],
+  "topics": [
+   "qhd",
+   "sohoc",
+   "tohop"
+  ]
+ },
+ "cc01599": {
+  "name": "Multicolored Marbles",
+  "tags": [
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc01601": {
+  "name": "Roads in Berland",
+  "tags": [
+   "graphs",
+   "shortest paths"
+  ],
+  "topics": [
+   "dothi",
+   "duongdi"
+  ]
+ },
+ "cc01602": {
+  "name": "Coin Troubles",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc01603": {
+  "name": "Optimizer",
+  "tags": [
+   "data structures",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc01605": {
+  "name": "Vasya and Robot",
+  "tags": [
+   "brute force",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01606": {
+  "name": "Semifinals",
+  "tags": [
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc01607": {
+  "name": "Cubical Planet",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01612": {
+  "name": "Ilya and Escalator",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "math",
+   "probabilities"
+  ],
+  "topics": [
+   "tohop",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc01614": {
+  "name": "Lengthening Sticks",
+  "tags": [
+   "combinatorics",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "tohop",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01616": {
+  "name": "Gena's Code",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01620": {
+  "name": "Recover the String",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01622": {
+  "name": "Lesha and array splitting",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc01624": {
+  "name": "Beaver",
+  "tags": [
+   "data structures",
+   "dp",
+   "greedy",
+   "hashing",
+   "strings",
+   "two pointers"
+  ],
+  "topics": [
+   "ctdl",
+   "qhd",
+   "thamlam",
+   "xau",
+   "haicontro"
+  ]
+ },
+ "cc01626": {
+  "name": "Curriculum Vitae",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc01627": {
+  "name": "Ordering Pizza",
+  "tags": [
+   "binary search",
+   "sortings",
+   "ternary search"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sapxep"
+  ]
+ },
+ "cc01631": {
+  "name": "Byteland, Berland and Disputed Cities",
+  "tags": [
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc01632": {
+  "name": "Commentary Boxes",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01677": {
+  "name": "Smallest Word",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc01678": {
+  "name": "Vova and Train",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01682": {
+  "name": "Alarm Clocks Everywhere",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01683": {
+  "name": "Digits Sequence (Hard Edition)",
+  "tags": [
+   "binary search",
+   "divide and conquer",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "cayphandoan",
+   "mang"
+  ]
+ },
+ "cc01686": {
+  "name": "Labs",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc01687": {
+  "name": "Send Boxes to Alice (Easy Version)",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math",
+   "number theory",
+   "ternary search",
+   "two pointers"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "chatnhiphan",
+   "haicontro"
+  ]
+ },
+ "cc01690": {
+  "name": "Journey Planning",
+  "tags": [
+   "data structures",
+   "dp",
+   "greedy",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "qhd",
+   "thamlam",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc01697": {
+  "name": "Strange Partition",
+  "tags": [
+   "greedy",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01701": {
+  "name": "Plane of Tanks: Pro",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01702": {
+  "name": "Try and Catch",
+  "tags": [
+   "expression parsing",
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01703": {
+  "name": "Color Stripe",
+  "tags": [
+   "brute force",
+   "dp",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "thamlam"
+  ]
+ },
+ "cc01708": {
+  "name": "Xenia and Weights",
+  "tags": [
+   "constructive algorithms",
+   "dfs and similar",
+   "dp",
+   "graphs",
+   "greedy",
+   "shortest paths"
+  ],
+  "topics": [
+   "dothi",
+   "qhd",
+   "thamlam",
+   "duongdi"
+  ]
+ },
+ "cc01714": {
+  "name": "Table Decorations",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc01719": {
+  "name": "Longest Regular Bracket Sequence",
+  "tags": [
+   "constructive algorithms",
+   "data structures",
+   "dp",
+   "greedy",
+   "sortings",
+   "strings"
+  ],
+  "topics": [
+   "ctdl",
+   "qhd",
+   "thamlam",
+   "sapxep",
+   "xau"
+  ]
+ },
+ "cc01720": {
+  "name": "Infinite Sequence",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01722": {
+  "name": "Magic Powder - 1",
+  "tags": [
+   "binary search",
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc01723": {
+  "name": "Couple Cover",
+  "tags": [
+   "brute force",
+   "dp",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc01725": {
+  "name": "Subordinates",
+  "tags": [
+   "constructive algorithms",
+   "data structures",
+   "graphs",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "dothi",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc01730": {
+  "name": "Arpa and a list of numbers",
+  "tags": [
+   "implementation",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc01735": {
+  "name": "Divide by three, multiply by two",
+  "tags": [
+   "dfs and similar",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "dothi",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc01736": {
+  "name": "Roman Digits",
+  "tags": [
+   "brute force",
+   "combinatorics",
+   "dp",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "tohop",
+   "qhd",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01782": {
+  "name": "Decorate Apple Tree",
+  "tags": [
+   "constructive algorithms",
+   "dfs and similar",
+   "dp",
+   "graphs",
+   "greedy",
+   "sortings",
+   "trees"
+  ],
+  "topics": [
+   "dothi",
+   "qhd",
+   "thamlam",
+   "sapxep",
+   "cay"
+  ]
+ },
+ "cc01786": {
+  "name": "Hide and Seek",
+  "tags": [
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc01787": {
+  "name": "Good Triple",
+  "tags": [
+   "brute force",
+   "two pointers"
+  ],
+  "topics": [
+   "quaylui",
+   "haicontro"
+  ]
+ },
+ "cc01793": {
+  "name": "Minimax Problem",
+  "tags": [
+   "binary search",
+   "bitmasks",
+   "dp"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "qhd"
+  ]
+ },
+ "cc01802": {
+  "name": "Arena",
+  "tags": [
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "coban"
+  ]
+ },
+ "cc01808": {
+  "name": "Cactus",
+  "tags": [
+   "data structures",
+   "dfs and similar",
+   "dp",
+   "graphs",
+   "trees"
+  ],
+  "topics": [
+   "ctdl",
+   "dothi",
+   "qhd",
+   "cay"
+  ]
+ },
+ "cc01809": {
+  "name": "Sum",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01812": {
+  "name": "Constellation",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc01813": {
+  "name": "Jeff and Furik",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "probabilities"
+  ],
+  "topics": [
+   "tohop",
+   "qhd"
+  ]
+ },
+ "cc01819": {
+  "name": "Restoring Increasing Sequence",
+  "tags": [
+   "binary search",
+   "brute force",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc01822": {
+  "name": "Inventory",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01832": {
+  "name": "Mike and palindrome",
+  "tags": [
+   "brute force",
+   "constructive algorithms",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau"
+  ]
+ },
+ "cc01833": {
+  "name": "Sofa Thief",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc01835": {
+  "name": "Polycarp and Letters",
+  "tags": [
+   "brute force",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc01836": {
+  "name": "Chord",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc01840": {
+  "name": "Equal Sums",
+  "tags": [
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc01887": {
+  "name": "Thematic Contests",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc01889": {
+  "name": "Pavel and Triangles",
+  "tags": [
+   "brute force",
+   "dp",
+   "fft",
+   "greedy",
+   "ternary search"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "thamlam",
+   "chatnhiphan"
+  ]
+ },
+ "cc01890": {
+  "name": "Hate \"A\"",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc01900": {
+  "name": "Orac and Medians",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc01904": {
+  "name": "Reorder",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01909": {
+  "name": "Substring and Subsequence",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc01912": {
+  "name": "Shifts",
+  "tags": [
+   "brute force",
+   "two pointers"
+  ],
+  "topics": [
+   "quaylui",
+   "haicontro"
+  ]
+ },
+ "cc01914": {
+  "name": "Tournament",
+  "tags": [
+   "bitmasks",
+   "brute force",
+   "dfs and similar",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi",
+   "thamlam"
+  ]
+ },
+ "cc01915": {
+  "name": "Eugeny and Array",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc01918": {
+  "name": "Inna and Pink Pony",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc01925": {
+  "name": "Physical Education",
+  "tags": [
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc01934": {
+  "name": "Bachgold Problem",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc01937": {
+  "name": "Makes And The Product",
+  "tags": [
+   "combinatorics",
+   "implementation",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "tohop",
+   "sohoc",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc01939": {
+  "name": "Kayaking",
+  "tags": [
+   "brute force",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc01941": {
+  "name": "Inversion Counting",
+  "tags": [
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc01944": {
+  "name": "High School: Become Human",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01989": {
+  "name": "Benches",
+  "tags": [
+   "binary search",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "mang"
+  ]
+ },
+ "cc01992": {
+  "name": "Lunar New Year and a Wander",
+  "tags": [
+   "data structures",
+   "dfs and similar",
+   "graphs",
+   "greedy",
+   "shortest paths"
+  ],
+  "topics": [
+   "ctdl",
+   "dothi",
+   "thamlam",
+   "duongdi"
+  ]
+ },
+ "cc01993": {
+  "name": "K Balanced Teams",
+  "tags": [
+   "dp",
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "qhd",
+   "sapxep",
+   "haicontro"
+  ]
+ },
+ "cc01994": {
+  "name": "Make Them Equal",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc01998": {
+  "name": "Social Network (easy version)",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02001": {
+  "name": "String Coloring (hard version)",
+  "tags": [
+   "data structures",
+   "dp"
+  ],
+  "topics": [
+   "ctdl",
+   "qhd"
+  ]
+ },
+ "cc02002": {
+  "name": "Present to Mom",
+  "tags": [
+   "binary search",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "haicontro"
+  ]
+ },
+ "cc02008": {
+  "name": "Divide and Sum",
+  "tags": [
+   "combinatorics",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "tohop",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc02009": {
+  "name": "Lucky Number 2",
+  "tags": [
+   "constructive algorithms"
+  ],
+  "topics": []
+ },
+ "cc02012": {
+  "name": "AquaMoon and Strange Sort",
+  "tags": [
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc02017": {
+  "name": "Below the Diagonal",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc02018": {
+  "name": "Bath Queue",
+  "tags": [
+   "combinatorics",
+   "dp",
+   "probabilities"
+  ],
+  "topics": [
+   "tohop",
+   "qhd"
+  ]
+ },
+ "cc02023": {
+  "name": "Minesweeper 1D",
+  "tags": [
+   "dp",
+   "implementation"
+  ],
+  "topics": [
+   "qhd",
+   "mang"
+  ]
+ },
+ "cc02024": {
+  "name": "Chemistry Experiment",
+  "tags": [
+   "binary search",
+   "data structures",
+   "ternary search"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl"
+  ]
+ },
+ "cc02025": {
+  "name": "Little Pony and Sort by Shift",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02027": {
+  "name": "Watermelon",
+  "tags": [
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc02029": {
+  "name": "Two Substrings",
+  "tags": [
+   "brute force",
+   "dp",
+   "greedy",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "thamlam",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc02030": {
+  "name": "Modulo Sum",
+  "tags": [
+   "combinatorics",
+   "data structures",
+   "dp",
+   "two pointers"
+  ],
+  "topics": [
+   "tohop",
+   "ctdl",
+   "qhd",
+   "haicontro"
+  ]
+ },
+ "cc02032": {
+  "name": "Professor GukiZ and Two Arrays",
+  "tags": [
+   "binary search",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "haicontro"
+  ]
+ },
+ "cc02033": {
+  "name": "Little Artem and Dance",
+  "tags": [
+   "brute force",
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc02034": {
+  "name": "Petya and Java",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc02039": {
+  "name": "Innokenty and a Football League",
+  "tags": [
+   "2-sat",
+   "graphs",
+   "greedy",
+   "implementation",
+   "shortest paths",
+   "strings"
+  ],
+  "topics": [
+   "dothi",
+   "thamlam",
+   "duongdi",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc02042": {
+  "name": "Arpa and a list of numbers",
+  "tags": [
+   "implementation",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02044": {
+  "name": "Dividing the numbers",
+  "tags": [
+   "constructive algorithms",
+   "graphs",
+   "math"
+  ],
+  "topics": [
+   "dothi",
+   "sohoc"
+  ]
+ },
+ "cc02046": {
+  "name": "Primal Sport",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02093": {
+  "name": "Vasya and Golden Ticket",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02097": {
+  "name": "Magic Gems",
+  "tags": [
+   "dp",
+   "math",
+   "matrices"
+  ],
+  "topics": [
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc02100": {
+  "name": "The Doctor Meets Vader (Easy)",
+  "tags": [
+   "binary search",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sapxep"
+  ]
+ },
+ "cc02103": {
+  "name": "Pens and Pencils",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02104": {
+  "name": "Editor",
+  "tags": [
+   "data structures",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "mang"
+  ]
+ },
+ "cc02105": {
+  "name": "Mezo Playing Zoma",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02110": {
+  "name": "Suborrays",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02111": {
+  "name": "Shurikens",
+  "tags": [
+   "data structures",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc02116": {
+  "name": "Pocket Book",
+  "tags": [
+   "combinatorics"
+  ],
+  "topics": [
+   "tohop"
+  ]
+ },
+ "cc02119": {
+  "name": "Photographer",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc02122": {
+  "name": "Learning Languages",
+  "tags": [
+   "dfs and similar",
+   "dsu"
+  ],
+  "topics": [
+   "dothi",
+   "ctdl"
+  ]
+ },
+ "cc02123": {
+  "name": "Mail Stamps",
+  "tags": [
+   "data structures",
+   "dfs and similar",
+   "graphs",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "dothi",
+   "mang"
+  ]
+ },
+ "cc02124": {
+  "name": "Black-and-White Cube",
+  "tags": [
+   "combinatorics",
+   "constructive algorithms"
+  ],
+  "topics": [
+   "tohop"
+  ]
+ },
+ "cc02125": {
+  "name": "Lucky Common Subsequence",
+  "tags": [
+   "dp",
+   "strings"
+  ],
+  "topics": [
+   "qhd",
+   "xau"
+  ]
+ },
+ "cc02128": {
+  "name": "Mashmokh and Numbers",
+  "tags": [
+   "constructive algorithms",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02129": {
+  "name": "Borya and Hanabi",
+  "tags": [
+   "bitmasks",
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc02130": {
+  "name": "Restore Cube",
+  "tags": [
+   "brute force",
+   "geometry"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc02131": {
+  "name": "Giga Tower",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc02140": {
+  "name": "Cellular Network",
+  "tags": [
+   "binary search",
+   "implementation",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "haicontro",
+   "mang"
+  ]
+ },
+ "cc02141": {
+  "name": "Dense Subsequence",
+  "tags": [
+   "data structures",
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc02142": {
+  "name": "Green and Black Tea",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc02144": {
+  "name": "Presents in Bankopolis",
+  "tags": [
+   "dp",
+   "graphs",
+   "shortest paths"
+  ],
+  "topics": [
+   "qhd",
+   "dothi",
+   "duongdi"
+  ]
+ },
+ "cc02145": {
+  "name": "An abandoned sentiment from past",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "coban"
+  ]
+ },
+ "cc02146": {
+  "name": "Magical Array",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02147": {
+  "name": "Embassy Queue",
+  "tags": [
+   "data structures",
+   "greedy"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam"
+  ]
+ },
+ "cc02197": {
+  "name": "Coffee Break",
+  "tags": [
+   "binary search",
+   "data structures",
+   "greedy",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "thamlam",
+   "haicontro"
+  ]
+ },
+ "cc02200": {
+  "name": "Helping Hiasat",
+  "tags": [
+   "bitmasks",
+   "brute force",
+   "dp",
+   "meet-in-the-middle"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd"
+  ]
+ },
+ "cc02201": {
+  "name": "Middle of the Contest",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02208": {
+  "name": "As Simple as One and Two",
+  "tags": [
+   "dp",
+   "greedy"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam"
+  ]
+ },
+ "cc02210": {
+  "name": "Opposites Attract",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02213": {
+  "name": "Berserk And Fireball",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation",
+   "math",
+   "two pointers"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "haicontro",
+   "mang"
+  ]
+ },
+ "cc02218": {
+  "name": "Let's Go Hiking",
+  "tags": [
+   "games",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc02223": {
+  "name": "Ice Skating",
+  "tags": [
+   "brute force",
+   "dfs and similar",
+   "dsu",
+   "graphs"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi",
+   "ctdl"
+  ]
+ },
+ "cc02224": {
+  "name": "Cinema",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02225": {
+  "name": "Good Sequences",
+  "tags": [
+   "dp",
+   "number theory"
+  ],
+  "topics": [
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc02226": {
+  "name": "Polo the Penguin and Houses",
+  "tags": [
+   "combinatorics"
+  ],
+  "topics": [
+   "tohop"
+  ]
+ },
+ "cc02228": {
+  "name": "Puzzles",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc02229": {
+  "name": "Fire Again",
+  "tags": [
+   "brute force",
+   "dfs and similar",
+   "shortest paths"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi",
+   "duongdi"
+  ]
+ },
+ "cc02230": {
+  "name": "Milking cows",
+  "tags": [
+   "data structures",
+   "greedy"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam"
+  ]
+ },
+ "cc02232": {
+  "name": "Black Square",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02234": {
+  "name": "Dreamoon and Stairs",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02235": {
+  "name": "Sum",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02237": {
+  "name": "Cutting Jigsaw Puzzle",
+  "tags": [
+   "hashing",
+   "implementation"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc02240": {
+  "name": "Enemy is weak",
+  "tags": [
+   "data structures",
+   "trees"
+  ],
+  "topics": [
+   "ctdl",
+   "cay"
+  ]
+ },
+ "cc02242": {
+  "name": "Little Artem and Grasshopper",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02245": {
+  "name": "Ostap and Grasshopper",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "coban"
+  ]
+ },
+ "cc02246": {
+  "name": "Life Without Zeros",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02249": {
+  "name": "Black Square",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02250": {
+  "name": "Biathlon",
+  "tags": [
+   "binary search",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "mang"
+  ]
+ },
+ "cc02252": {
+  "name": "Squares and not squares",
+  "tags": [
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc02255": {
+  "name": "Valhalla Siege",
+  "tags": [
+   "binary search"
+  ],
+  "topics": [
+   "chatnhiphan"
+  ]
+ },
+ "cc02256": {
+  "name": "Suit and Tie",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02308": {
+  "name": "Ropewalkers",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02309": {
+  "name": "Boxers",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc02310": {
+  "name": "Substring Game in the Lesson",
+  "tags": [
+   "games",
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc02317": {
+  "name": "GCD Compression",
+  "tags": [
+   "constructive algorithms",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02326": {
+  "name": "Vasya's Calendar",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02327": {
+  "name": "Little Elephant and Cards",
+  "tags": [
+   "binary search",
+   "data structures"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl"
+  ]
+ },
+ "cc02328": {
+  "name": "System Administrator",
+  "tags": [
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc02329": {
+  "name": "Code Parsing",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02330": {
+  "name": "Books",
+  "tags": [
+   "binary search",
+   "brute force",
+   "implementation",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "haicontro",
+   "mang"
+  ]
+ },
+ "cc02334": {
+  "name": "Collecting Beats is Fun",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02339": {
+  "name": "Rock-paper-scissors",
+  "tags": [
+   "implementation",
+   "schedules"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02342": {
+  "name": "Lineland Mail",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "coban"
+  ]
+ },
+ "cc02345": {
+  "name": "Divisibility",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02346": {
+  "name": "Qualifying Contest",
+  "tags": [
+   "constructive algorithms",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc02349": {
+  "name": "Transformation: from A to B",
+  "tags": [
+   "brute force",
+   "dfs and similar",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi",
+   "sohoc"
+  ]
+ },
+ "cc02350": {
+  "name": "Santa Claus and Keyboard Check",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc02354": {
+  "name": "Godsend",
+  "tags": [
+   "games",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02356": {
+  "name": "Local Extrema",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "coban"
+  ]
+ },
+ "cc02357": {
+  "name": "Door Frames",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc02409": {
+  "name": "Best Subsegment",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02412": {
+  "name": "Heidi Learns Hashing (Easy)",
+  "tags": [
+   "brute force",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc02414": {
+  "name": "Periodic integer number",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc02416": {
+  "name": "PIN Codes",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc02419": {
+  "name": "Divisibility Problem",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02420": {
+  "name": "Phoenix and Balance",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc02425": {
+  "name": "Strange Functions",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02428": {
+  "name": "Sifid and Strange Subsequences",
+  "tags": [
+   "greedy",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc02429": {
+  "name": "Unlucky Ticket",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc02434": {
+  "name": "Little Girl and Maximum Sum",
+  "tags": [
+   "data structures",
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc02436": {
+  "name": "Ciel and Robot",
+  "tags": [
+   "binary search",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02437": {
+  "name": "Difference Row",
+  "tags": [
+   "constructive algorithms",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc02438": {
+  "name": "Berland Bingo",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02447": {
+  "name": "Alena's Schedule",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02449": {
+  "name": "A Student's Dream",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc02453": {
+  "name": "Checking the Calendar",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02454": {
+  "name": "Compote",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc02456": {
+  "name": "Oleg and shares",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc02462": {
+  "name": "Peculiar apple-tree",
+  "tags": [
+   "dfs and similar",
+   "graphs",
+   "trees"
+  ],
+  "topics": [
+   "dothi",
+   "cay"
+  ]
+ },
+ "cc02464": {
+  "name": "Game",
+  "tags": [
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc02510": {
+  "name": "LCM",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02513": {
+  "name": "Even Substrings",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "coban"
+  ]
+ },
+ "cc02514": {
+  "name": "Long Number",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc02519": {
+  "name": "Payment Without Change",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02520": {
+  "name": "Wasted Time",
+  "tags": [
+   "geometry"
+  ],
+  "topics": []
+ },
+ "cc02523": {
+  "name": "Road To Zero",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc02524": {
+  "name": "XXXXX",
+  "tags": [
+   "brute force",
+   "data structures",
+   "number theory",
+   "two pointers"
+  ],
+  "topics": [
+   "quaylui",
+   "ctdl",
+   "sohoc",
+   "haicontro"
+  ]
+ },
+ "cc02535": {
+  "name": "Little Elephant and Function",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02536": {
+  "name": "Internet Address",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc02543": {
+  "name": "Long Path",
+  "tags": [
+   "dp",
+   "implementation"
+  ],
+  "topics": [
+   "qhd",
+   "mang"
+  ]
+ },
+ "cc02545": {
+  "name": "Pashmak and Garden",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02549": {
+  "name": "Kyoya and Photobooks",
+  "tags": [
+   "brute force",
+   "math",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "xau"
+  ]
+ },
+ "cc02552": {
+  "name": "Making a String",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc02566": {
+  "name": "Quirky Quantifiers",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02567": {
+  "name": "Kuro and Walking Route",
+  "tags": [
+   "dfs and similar",
+   "trees"
+  ],
+  "topics": [
+   "dothi",
+   "cay"
+  ]
+ },
+ "cc02617": {
+  "name": "Creative Snap",
+  "tags": [
+   "binary search",
+   "brute force",
+   "divide and conquer",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "cayphandoan",
+   "sohoc"
+  ]
+ },
+ "cc02618": {
+  "name": "Game 23",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02627": {
+  "name": "Maximums",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc02632": {
+  "name": "Help Farmer",
+  "tags": [
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc02644": {
+  "name": "Schedule",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02648": {
+  "name": "Kicker",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02649": {
+  "name": "Devu, the Dumb Guy",
+  "tags": [
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc02652": {
+  "name": "Anya and Ghosts",
+  "tags": [
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc02655": {
+  "name": "Robot's Task",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc02659": {
+  "name": "Vanya and Fence",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02660": {
+  "name": "Triangle",
+  "tags": [
+   "brute force",
+   "geometry"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc02662": {
+  "name": "Vladik and flights",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc02663": {
+  "name": "Mahmoud and a Message",
+  "tags": [
+   "brute force",
+   "dp",
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc02666": {
+  "name": "Text Volume",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02720": {
+  "name": "Integer Sequence Dividing",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02721": {
+  "name": "Be Positive",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02724": {
+  "name": "Caesar's Legions",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc02728": {
+  "name": "Interesting Subarray",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc02734": {
+  "name": "Remove Smallest",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc02741": {
+  "name": "Substring and Subsequence",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc02742": {
+  "name": "Triangle",
+  "tags": [
+   "brute force",
+   "geometry"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc02743": {
+  "name": "Game",
+  "tags": [
+   "dfs and similar",
+   "greedy"
+  ],
+  "topics": [
+   "dothi",
+   "thamlam"
+  ]
+ },
+ "cc02744": {
+  "name": "Free Cash",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02750": {
+  "name": "Towers",
+  "tags": [
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc02752": {
+  "name": "Police Recruits",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02760": {
+  "name": "The Labyrinth",
+  "tags": [
+   "dfs and similar"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc02767": {
+  "name": "Shell Game",
+  "tags": [
+   "constructive algorithms",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02769": {
+  "name": "I'm bored with life",
+  "tags": [
+   "implementation",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc02771": {
+  "name": "The Artful Expedient",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc02773": {
+  "name": "Jamie and Alarm Snooze",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc02774": {
+  "name": "Hamster Farm",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02823": {
+  "name": "Card Game",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02824": {
+  "name": "The Pleasant Walk",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02825": {
+  "name": "Lucky Sum of Digits",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc02830": {
+  "name": "Swap Letters",
+  "tags": [
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc02833": {
+  "name": "Cut and Paste",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02838": {
+  "name": "Three Pairwise Maximums",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02845": {
+  "name": "Colliders",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02848": {
+  "name": "Shooshuns and Sequence",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc02854": {
+  "name": "The Fibonacci Segment",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02855": {
+  "name": "Fox and Number Game",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc02858": {
+  "name": "Codecraft III",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02862": {
+  "name": "Case of Matryoshkas",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc02865": {
+  "name": "War of the Corporations",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc02869": {
+  "name": "Way Too Long Words",
+  "tags": [
+   "strings"
+  ],
+  "topics": [
+   "xau"
+  ]
+ },
+ "cc02870": {
+  "name": "Alyona and mex",
+  "tags": [
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc02871": {
+  "name": "Timofey and cubes",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02875": {
+  "name": "Maxim Buys an Apartment",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02881": {
+  "name": "Help Victoria the Wise",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc02937": {
+  "name": "Diverse Matrix",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc02945": {
+  "name": "Prime Square",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc02953": {
+  "name": "Planets",
+  "tags": [
+   "binary search",
+   "data structures",
+   "graphs",
+   "shortest paths"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "dothi",
+   "duongdi"
+  ]
+ },
+ "cc02958": {
+  "name": "TL",
+  "tags": [
+   "brute force",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc02959": {
+  "name": "Inna and Nine",
+  "tags": [
+   "combinatorics",
+   "greedy"
+  ],
+  "topics": [
+   "tohop",
+   "thamlam"
+  ]
+ },
+ "cc02969": {
+  "name": "New Year and Days",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc02974": {
+  "name": "Interview with Oleg",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "coban"
+  ]
+ },
+ "cc02975": {
+  "name": "Parallelogram is Back",
+  "tags": [
+   "brute force",
+   "constructive algorithms",
+   "geometry"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc02977": {
+  "name": "k-Factorization",
+  "tags": [
+   "implementation",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc02978": {
+  "name": "Really Big Numbers",
+  "tags": [
+   "binary search",
+   "brute force",
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc02985": {
+  "name": "Three displays",
+  "tags": [
+   "brute force",
+   "dp",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "mang"
+  ]
+ },
+ "cc03030": {
+  "name": "Valid BFS?",
+  "tags": [
+   "dfs and similar",
+   "graphs",
+   "shortest paths",
+   "trees"
+  ],
+  "topics": [
+   "dothi",
+   "duongdi",
+   "cay"
+  ]
+ },
+ "cc03037": {
+  "name": "Candies!",
+  "tags": [
+   "data structures",
+   "dp",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "ctdl",
+   "qhd",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc03056": {
+  "name": "BerOS file system",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03058": {
+  "name": "Adding Digits",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc03066": {
+  "name": "Indian Summer",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc03069": {
+  "name": "A and B and Chess",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc03070": {
+  "name": "Equidistant String",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc03074": {
+  "name": "XOR Equation",
+  "tags": [
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc03077": {
+  "name": "Text Messaging",
+  "tags": [
+   "expression parsing",
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc03081": {
+  "name": "Kalevitch and Chess",
+  "tags": [
+   "brute force",
+   "constructive algorithms"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc03085": {
+  "name": "Rumor",
+  "tags": [
+   "dfs and similar",
+   "graphs",
+   "greedy"
+  ],
+  "topics": [
+   "dothi",
+   "thamlam"
+  ]
+ },
+ "cc03089": {
+  "name": "Graph And Its Complement",
+  "tags": [
+   "constructive algorithms",
+   "graphs",
+   "implementation"
+  ],
+  "topics": [
+   "dothi",
+   "mang"
+  ]
+ },
+ "cc03133": {
+  "name": "Delete from the Left",
+  "tags": [
+   "brute force",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "xau",
+   "coban"
+  ]
+ },
+ "cc03137": {
+  "name": "Letters Rearranging",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "sortings",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "xau"
+  ]
+ },
+ "cc03138": {
+  "name": "Sasha and Magnetic Machines",
+  "tags": [
+   "greedy",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc03139": {
+  "name": "Superhero Battle",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03161": {
+  "name": "Barcode",
+  "tags": [
+   "dp",
+   "matrices"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc03162": {
+  "name": "Ring road",
+  "tags": [
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc03165": {
+  "name": "Ping-Pong (Easy Version)",
+  "tags": [
+   "dfs and similar",
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc03170": {
+  "name": "Football",
+  "tags": [
+   "strings"
+  ],
+  "topics": [
+   "xau"
+  ]
+ },
+ "cc03172": {
+  "name": "Valuable Resources",
+  "tags": [
+   "brute force",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc03173": {
+  "name": "Painting Pebbles",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc03176": {
+  "name": "Olesya and Rodion",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03177": {
+  "name": "Magic Spheres",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03178": {
+  "name": "Tennis Tournament",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc03179": {
+  "name": "z-sort",
+  "tags": [
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc03182": {
+  "name": "Verse Pattern",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc03185": {
+  "name": "Bear and Big Brother",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc03188": {
+  "name": "k-rounding",
+  "tags": [
+   "brute force",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc03192": {
+  "name": "Tritonic Iridescence",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03193": {
+  "name": "Row",
+  "tags": [
+   "brute force",
+   "constructive algorithms"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc03238": {
+  "name": "Array Product",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc03239": {
+  "name": "Vasya and Isolated Vertices",
+  "tags": [
+   "constructive algorithms",
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc03243": {
+  "name": "Walking Robot",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc03245": {
+  "name": "Drinks Choosing",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc03248": {
+  "name": "Silly Mistake",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc03251": {
+  "name": "Navigation System",
+  "tags": [
+   "dfs and similar",
+   "graphs",
+   "shortest paths"
+  ],
+  "topics": [
+   "dothi",
+   "duongdi"
+  ]
+ },
+ "cc03253": {
+  "name": "Johnny and Contribution",
+  "tags": [
+   "constructive algorithms",
+   "graphs",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "dothi",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc03256": {
+  "name": "Lonely Numbers",
+  "tags": [
+   "binary search",
+   "math",
+   "number theory",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sohoc",
+   "haicontro"
+  ]
+ },
+ "cc03257": {
+  "name": "Knapsack",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc03258": {
+  "name": "Strange Birthday Party",
+  "tags": [
+   "binary search",
+   "dp",
+   "greedy",
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "qhd",
+   "thamlam",
+   "sapxep",
+   "haicontro"
+  ]
+ },
+ "cc03259": {
+  "name": "Max and Mex",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03262": {
+  "name": "Problem About Equation",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03264": {
+  "name": "Airport",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03273": {
+  "name": "Football Kit",
+  "tags": [
+   "brute force",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc03276": {
+  "name": "Registration system",
+  "tags": [
+   "data structures",
+   "hashing",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc03277": {
+  "name": "Pasha and String",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "xau"
+  ]
+ },
+ "cc03278": {
+  "name": "Divisibility by Eight",
+  "tags": [
+   "brute force",
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc03280": {
+  "name": "Fortune Telling",
+  "tags": [
+   "implementation",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc03286": {
+  "name": "Taxes",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03287": {
+  "name": "Frodo and pillows",
+  "tags": [
+   "binary search",
+   "greedy"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam"
+  ]
+ },
+ "cc03290": {
+  "name": "Sets",
+  "tags": [
+   "constructive algorithms",
+   "hashing",
+   "implementation"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc03297": {
+  "name": "World Cup",
+  "tags": [
+   "binary search",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sohoc"
+  ]
+ },
+ "cc03344": {
+  "name": "Dorm Water Supply",
+  "tags": [
+   "dfs and similar",
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc03358": {
+  "name": "Omkar and Completion",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc03360": {
+  "name": "Killjoy",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc03369": {
+  "name": "Cycles",
+  "tags": [
+   "binary search",
+   "constructive algorithms",
+   "graphs",
+   "greedy"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "dothi",
+   "thamlam"
+  ]
+ },
+ "cc03379": {
+  "name": "I Wanna Be the Guy",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "coban"
+  ]
+ },
+ "cc03387": {
+  "name": "Hard Process",
+  "tags": [
+   "binary search",
+   "dp",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "qhd",
+   "haicontro"
+  ]
+ },
+ "cc03389": {
+  "name": "Brain's Photos",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc03393": {
+  "name": "Mike and strings",
+  "tags": [
+   "brute force",
+   "dp",
+   "strings"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "xau"
+  ]
+ },
+ "cc03394": {
+  "name": "Multicolored Cars",
+  "tags": [
+   "data structures",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "mang"
+  ]
+ },
+ "cc03396": {
+  "name": "Bus",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc03397": {
+  "name": "Keyboard",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03449": {
+  "name": "Splitting into digits",
+  "tags": [
+   "constructive algorithms",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc03451": {
+  "name": "Neko Performs Cat Furrier Transform",
+  "tags": [
+   "bitmasks",
+   "constructive algorithms",
+   "dfs and similar",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi",
+   "sohoc"
+  ]
+ },
+ "cc03454": {
+  "name": "Put Knight!",
+  "tags": [
+   "games",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03455": {
+  "name": "Ania and Minimizing",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc03468": {
+  "name": "AGAGA XOOORRR",
+  "tags": [
+   "bitmasks",
+   "brute force",
+   "dp",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "thamlam"
+  ]
+ },
+ "cc03471": {
+  "name": "Demonstration",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc03473": {
+  "name": "Easy Tape Programming",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc03479": {
+  "name": "Sereja and Stairs",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc03480": {
+  "name": "Nuts",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc03481": {
+  "name": "Game of chess unfinished",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03488": {
+  "name": "Divisibility",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03490": {
+  "name": "Bear and Displayed Friends",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03494": {
+  "name": "Kostya the Sculptor",
+  "tags": [
+   "data structures",
+   "hashing"
+  ],
+  "topics": [
+   "ctdl",
+   "xau"
+  ]
+ },
+ "cc03496": {
+  "name": "Weird Rounding",
+  "tags": [
+   "brute force",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc03497": {
+  "name": "Send the Fool Further! (easy)",
+  "tags": [
+   "dfs and similar",
+   "graphs",
+   "trees"
+  ],
+  "topics": [
+   "dothi",
+   "cay"
+  ]
+ },
+ "cc03500": {
+  "name": "Maximum of Maximums of Minimums",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc03501": {
+  "name": "Scarborough Fair",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc03503": {
+  "name": "Our Tanya is Crying Out Loud",
+  "tags": [
+   "dp",
+   "greedy"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam"
+  ]
+ },
+ "cc03549": {
+  "name": "Fly",
+  "tags": [
+   "binary search",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "sohoc"
+  ]
+ },
+ "cc03550": {
+  "name": "Vasya and Arrays",
+  "tags": [
+   "greedy",
+   "two pointers"
+  ],
+  "topics": [
+   "thamlam",
+   "haicontro"
+  ]
+ },
+ "cc03551": {
+  "name": "Sequence Transformation",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03554": {
+  "name": "System Testing",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03558": {
+  "name": "Square Filling",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc03559": {
+  "name": "p-binary",
+  "tags": [
+   "bitmasks",
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc03580": {
+  "name": "Ivan and Powers of Two",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc03588": {
+  "name": "Vasya and Football",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03596": {
+  "name": "Free Ice Cream",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc03602": {
+  "name": "Plug-in",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03605": {
+  "name": "Greed",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "coban"
+  ]
+ },
+ "cc03606": {
+  "name": "Perfect Squares",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc03608": {
+  "name": "Equator",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03653": {
+  "name": "Binary String Constructing",
+  "tags": [
+   "constructive algorithms"
+  ],
+  "topics": []
+ },
+ "cc03654": {
+  "name": "Minimum Value Rectangle",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc03661": {
+  "name": "Valeriy and Deque",
+  "tags": [
+   "data structures",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "mang"
+  ]
+ },
+ "cc03662": {
+  "name": "MP3",
+  "tags": [
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "sapxep",
+   "haicontro"
+  ]
+ },
+ "cc03663": {
+  "name": "Shooting",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "coban"
+  ]
+ },
+ "cc03675": {
+  "name": "New Year's Number",
+  "tags": [
+   "brute force",
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc03681": {
+  "name": "Bracket Sequence",
+  "tags": [
+   "data structures",
+   "expression parsing",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "mang"
+  ]
+ },
+ "cc03682": {
+  "name": "Colorful Graph",
+  "tags": [
+   "brute force",
+   "dfs and similar",
+   "graphs"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi"
+  ]
+ },
+ "cc03687": {
+  "name": "Dima and To-do List",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc03688": {
+  "name": "Army",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc03698": {
+  "name": "Cards",
+  "tags": [
+   "constructive algorithms",
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc03704": {
+  "name": "Code obfuscation",
+  "tags": [
+   "greedy",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc03706": {
+  "name": "Panoramix's Prediction",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc03708": {
+  "name": "Marvolo Gaunt's Ring",
+  "tags": [
+   "brute force",
+   "data structures",
+   "dp"
+  ],
+  "topics": [
+   "quaylui",
+   "ctdl",
+   "qhd"
+  ]
+ },
+ "cc03710": {
+  "name": "The Modcrab",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc03712": {
+  "name": "Fight Against Traffic",
+  "tags": [
+   "dfs and similar",
+   "graphs",
+   "shortest paths"
+  ],
+  "topics": [
+   "dothi",
+   "duongdi"
+  ]
+ },
+ "cc03714": {
+  "name": "Hexadecimal's Numbers",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc03758": {
+  "name": "Elections",
+  "tags": [
+   "brute force",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc03762": {
+  "name": "Lunar New Year and Number Division",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "sapxep",
+   "coban"
+  ]
+ },
+ "cc03763": {
+  "name": "Zero Quantity Maximization",
+  "tags": [
+   "hashing",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "xau",
+   "sohoc"
+  ]
+ },
+ "cc03764": {
+  "name": "Restoring Three Numbers",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03768": {
+  "name": "Equalize Prices Again",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03772": {
+  "name": "Yet Another Task with Queens",
+  "tags": [
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc03777": {
+  "name": "Years",
+  "tags": [
+   "data structures",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "sapxep"
+  ]
+ },
+ "cc03779": {
+  "name": "Lucky Conversion",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc03787": {
+  "name": "Queue at the School",
+  "tags": [
+   "constructive algorithms",
+   "graph matchings",
+   "implementation",
+   "shortest paths"
+  ],
+  "topics": [
+   "luong",
+   "duongdi",
+   "coban"
+  ]
+ },
+ "cc03788": {
+  "name": "pSort",
+  "tags": [
+   "dfs and similar",
+   "dsu",
+   "graphs"
+  ],
+  "topics": [
+   "dothi",
+   "ctdl"
+  ]
+ },
+ "cc03789": {
+  "name": "Sereja and Array",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03795": {
+  "name": "Little Pony and Crystal Mine",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc03802": {
+  "name": "Pearls in a Row",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc03803": {
+  "name": "Little Artem and Matrix",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03807": {
+  "name": "Taxes",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03813": {
+  "name": "Strange Game On Matrix",
+  "tags": [
+   "greedy",
+   "two pointers"
+  ],
+  "topics": [
+   "thamlam",
+   "haicontro"
+  ]
+ },
+ "cc03814": {
+  "name": "Months and Years",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc03816": {
+  "name": "Protect Sheep",
+  "tags": [
+   "brute force",
+   "dfs and similar",
+   "graphs",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "dothi",
+   "coban"
+  ]
+ },
+ "cc03863": {
+  "name": "Buses",
+  "tags": [
+   "binary search",
+   "data structures",
+   "dp"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "qhd"
+  ]
+ },
+ "cc03868": {
+  "name": "Nirvana",
+  "tags": [
+   "brute force",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc03869": {
+  "name": "Cat Party (Hard Edition)",
+  "tags": [
+   "data structures",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "mang"
+  ]
+ },
+ "cc03871": {
+  "name": "Maximum Median",
+  "tags": [
+   "binary search",
+   "greedy",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc03887": {
+  "name": "Twins",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc03891": {
+  "name": "Points on Line",
+  "tags": [
+   "binary search",
+   "combinatorics",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "tohop",
+   "haicontro"
+  ]
+ },
+ "cc03892": {
+  "name": "Little Girl and Game",
+  "tags": [
+   "games",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc03894": {
+  "name": "Ciel and Flowers",
+  "tags": [
+   "combinatorics",
+   "math"
+  ],
+  "topics": [
+   "tohop",
+   "sohoc"
+  ]
+ },
+ "cc03899": {
+  "name": "Valera and Fruits",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc03902": {
+  "name": "Fox And Snake",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc03906": {
+  "name": "Saitama Destroys Hotel",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc03966": {
+  "name": "Sonya and Exhibition",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc03967": {
+  "name": "Unnatural Conditions",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03970": {
+  "name": "Prefixes and Suffixes",
+  "tags": [
+   "strings"
+  ],
+  "topics": [
+   "xau"
+  ]
+ },
+ "cc03971": {
+  "name": "Superhero Transformation",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc03988": {
+  "name": "K-divisible Sum",
+  "tags": [
+   "binary search",
+   "constructive algorithms",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc03993": {
+  "name": "Theatre Square",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc03994": {
+  "name": "Array",
+  "tags": [
+   "bitmasks",
+   "implementation",
+   "two pointers"
+  ],
+  "topics": [
+   "quaylui",
+   "haicontro",
+   "mang"
+  ]
+ },
+ "cc03998": {
+  "name": "Worms Evolution",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04004": {
+  "name": "Little Dima and Equation",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc04006": {
+  "name": "Pasha and Pixels",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc04008": {
+  "name": "Pasha and Tea",
+  "tags": [
+   "constructive algorithms",
+   "implementation",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "sohoc",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc04011": {
+  "name": "XOR Equation",
+  "tags": [
+   "dp",
+   "math"
+  ],
+  "topics": [
+   "qhd",
+   "sohoc"
+  ]
+ },
+ "cc04012": {
+  "name": "Joysticks",
+  "tags": [
+   "dp",
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc04017": {
+  "name": "Mahmoud and Longest Uncommon Subsequence",
+  "tags": [
+   "constructive algorithms",
+   "strings"
+  ],
+  "topics": [
+   "xau"
+  ]
+ },
+ "cc04019": {
+  "name": "Summer sell-off",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc04023": {
+  "name": "Shockers",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc04024": {
+  "name": "Is This a Zebra?",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04071": {
+  "name": "Elections",
+  "tags": [
+   "brute force",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc04075": {
+  "name": "Divisors of Two Integers",
+  "tags": [
+   "brute force",
+   "greedy",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc04080": {
+  "name": "Equalizing by Division (hard version)",
+  "tags": [
+   "brute force",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "sapxep"
+  ]
+ },
+ "cc04084": {
+  "name": "Anu Has a Function",
+  "tags": [
+   "brute force",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc04087": {
+  "name": "Johnny and Contribution",
+  "tags": [
+   "constructive algorithms",
+   "graphs",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "dothi",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc04091": {
+  "name": "Knapsack",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc04092": {
+  "name": "Long Jumps",
+  "tags": [
+   "dp",
+   "graphs"
+  ],
+  "topics": [
+   "qhd",
+   "dothi"
+  ]
+ },
+ "cc04095": {
+  "name": "Hometask",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc04097": {
+  "name": "Lexicographically Maximum Subsequence",
+  "tags": [
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc04103": {
+  "name": "What is for dinner?",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc04105": {
+  "name": "Second-Price Auction",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc04108": {
+  "name": "Boredom",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc04109": {
+  "name": "Expression",
+  "tags": [
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc04112": {
+  "name": "Vanya and Books",
+  "tags": [
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc04113": {
+  "name": "Finding Team Member",
+  "tags": [
+   "brute force",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc04114": {
+  "name": "Extract Numbers",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc04124": {
+  "name": "Unimodal Array",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04126": {
+  "name": "Classroom Watch",
+  "tags": [
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc04130": {
+  "name": "Remove Duplicates",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc04181": {
+  "name": "Diverse Strings",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "coban"
+  ]
+ },
+ "cc04184": {
+  "name": "You Are Given a Decimal String...",
+  "tags": [
+   "brute force",
+   "dp",
+   "shortest paths"
+  ],
+  "topics": [
+   "quaylui",
+   "qhd",
+   "duongdi"
+  ]
+ },
+ "cc04193": {
+  "name": "Fix You",
+  "tags": [
+   "brute force",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "coban"
+  ]
+ },
+ "cc04197": {
+  "name": "Punctuation",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc04200": {
+  "name": "Dress'em in Vests!",
+  "tags": [
+   "binary search",
+   "brute force",
+   "greedy",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "thamlam",
+   "haicontro"
+  ]
+ },
+ "cc04201": {
+  "name": "Letter",
+  "tags": [
+   "dp"
+  ],
+  "topics": [
+   "qhd"
+  ]
+ },
+ "cc04204": {
+  "name": "Little Xor",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc04215": {
+  "name": "Fox And Names",
+  "tags": [
+   "dfs and similar",
+   "graphs",
+   "sortings"
+  ],
+  "topics": [
+   "dothi",
+   "sapxep"
+  ]
+ },
+ "cc04219": {
+  "name": "USB Flash Drives",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "coban"
+  ]
+ },
+ "cc04228": {
+  "name": "An express train to reveries",
+  "tags": [
+   "constructive algorithms"
+  ],
+  "topics": []
+ },
+ "cc04231": {
+  "name": "Petya and Catacombs",
+  "tags": [
+   "dsu",
+   "greedy",
+   "implementation",
+   "trees"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "cay",
+   "mang"
+  ]
+ },
+ "cc04234": {
+  "name": "Guard Duty (easy)",
+  "tags": [
+   "brute force",
+   "geometry",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc04279": {
+  "name": "Segment Occurrences",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc04281": {
+  "name": "Banh-mi",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "mang"
+  ]
+ },
+ "cc04282": {
+  "name": "Kvass and the Fair Nut",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc04287": {
+  "name": "Tokitsukaze and Mahjong",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc04288": {
+  "name": "Quiz League",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04291": {
+  "name": "Blocks",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc04292": {
+  "name": "Product of Three Numbers",
+  "tags": [
+   "greedy",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc04293": {
+  "name": "Restoring Permutation",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc04297": {
+  "name": "Literature Lesson",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04309": {
+  "name": "Lucky Permutation",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04311": {
+  "name": "Banana",
+  "tags": [
+   "binary search",
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam"
+  ]
+ },
+ "cc04323": {
+  "name": "Slime Combining",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc04328": {
+  "name": "Parade",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04332": {
+  "name": "Suitable Replacement",
+  "tags": [
+   "binary search",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc04338": {
+  "name": "Stairs and Elevators",
+  "tags": [
+   "binary search"
+  ],
+  "topics": [
+   "chatnhiphan"
+  ]
+ },
+ "cc04383": {
+  "name": "Reorder the Array",
+  "tags": [
+   "combinatorics",
+   "data structures",
+   "math",
+   "sortings",
+   "two pointers"
+  ],
+  "topics": [
+   "tohop",
+   "ctdl",
+   "sohoc",
+   "sapxep",
+   "haicontro"
+  ]
+ },
+ "cc04385": {
+  "name": "Elevator or Stairs?",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc04386": {
+  "name": "Minimizing the String",
+  "tags": [
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc04387": {
+  "name": "Gennady and a Card Game",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "coban"
+  ]
+ },
+ "cc04388": {
+  "name": "Tanya and Candies",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04390": {
+  "name": "Almost All Divisors",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04393": {
+  "name": "Lucky Transformation",
+  "tags": [
+   "strings"
+  ],
+  "topics": [
+   "xau"
+  ]
+ },
+ "cc04400": {
+  "name": "Presents",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc04401": {
+  "name": "Omkar and Password",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc04409": {
+  "name": "Series of Crimes",
+  "tags": [
+   "brute force",
+   "geometry",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "coban"
+  ]
+ },
+ "cc04411": {
+  "name": "Planets",
+  "tags": [
+   "binary search",
+   "data structures",
+   "graphs",
+   "shortest paths"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "ctdl",
+   "dothi",
+   "duongdi"
+  ]
+ },
+ "cc04413": {
+  "name": "Circle Line",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc04419": {
+  "name": "Booking System",
+  "tags": [
+   "binary search",
+   "dp",
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "qhd",
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc04420": {
+  "name": "Anton and Letters",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc04421": {
+  "name": "Inbox (100500)",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04422": {
+  "name": "SwapSort",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc04424": {
+  "name": "Cutting Banner",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc04429": {
+  "name": "Bear and Reverse Radewoosh",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc04433": {
+  "name": "Mammoth's Genome Decoding",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "coban"
+  ]
+ },
+ "cc04438": {
+  "name": "Polycarp's phone book",
+  "tags": [
+   "data structures",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "ctdl",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc04439": {
+  "name": "Div. 64",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04440": {
+  "name": "Cableway",
+  "tags": [
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc04441": {
+  "name": "Peculiar apple-tree",
+  "tags": [
+   "dfs and similar",
+   "graphs",
+   "trees"
+  ],
+  "topics": [
+   "dothi",
+   "cay"
+  ]
+ },
+ "cc04487": {
+  "name": "Photo of The Sky",
+  "tags": [
+   "brute force",
+   "implementation",
+   "math",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc04488": {
+  "name": "Equality",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "coban"
+  ]
+ },
+ "cc04490": {
+  "name": "Multi-Subject Competition",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc04491": {
+  "name": "Polycarp's New Job",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04492": {
+  "name": "Petya and Inequiations",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc04495": {
+  "name": "String Task",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc04501": {
+  "name": "Count the Arrays",
+  "tags": [
+   "combinatorics",
+   "math"
+  ],
+  "topics": [
+   "tohop",
+   "sohoc"
+  ]
+ },
+ "cc04502": {
+  "name": "Candies and Two Sisters",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04506": {
+  "name": "Fence",
+  "tags": [
+   "geometry",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04510": {
+  "name": "Perfectly Imperfect Array",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04513": {
+  "name": "Permutations",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc04515": {
+  "name": "LCM Challenge",
+  "tags": [
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04516": {
+  "name": "Maxim and Discounts",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc04517": {
+  "name": "Slightly Decreasing Permutations",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc04518": {
+  "name": "Accounting",
+  "tags": [
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc04525": {
+  "name": "MUH and Important Things",
+  "tags": [
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc04526": {
+  "name": "Treasure",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc04528": {
+  "name": "Soldier and Badges",
+  "tags": [
+   "brute force",
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc04532": {
+  "name": "Orchestra",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc04535": {
+  "name": "Optimal Point on a Line",
+  "tags": [
+   "brute force",
+   "sortings"
+  ],
+  "topics": [
+   "quaylui",
+   "sapxep"
+  ]
+ },
+ "cc04536": {
+  "name": "Coupons and Discounts",
+  "tags": [
+   "constructive algorithms",
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc04539": {
+  "name": "Vicious Keyboard",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc04540": {
+  "name": "Okabe and Boxes",
+  "tags": [
+   "data structures",
+   "greedy",
+   "trees"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "cay"
+  ]
+ },
+ "cc04546": {
+  "name": "Splits",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04547": {
+  "name": "Getting an A",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc04619": {
+  "name": "Team",
+  "tags": [
+   "brute force",
+   "greedy"
+  ],
+  "topics": [
+   "quaylui",
+   "thamlam"
+  ]
+ },
+ "cc04624": {
+  "name": "Bombs",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "mang"
+  ]
+ },
+ "cc04627": {
+  "name": "Martian Dollar",
+  "tags": [
+   "brute force"
+  ],
+  "topics": [
+   "quaylui"
+  ]
+ },
+ "cc04629": {
+  "name": "24 Game",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc04630": {
+  "name": "Team Olympiad",
+  "tags": [
+   "greedy",
+   "implementation",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep",
+   "coban"
+  ]
+ },
+ "cc04631": {
+  "name": "Chewbaсca and Number",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc04632": {
+  "name": "School Marks",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc04634": {
+  "name": "Chat room",
+  "tags": [
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc04636": {
+  "name": "Game",
+  "tags": [
+   "games",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04640": {
+  "name": "Road to Cinema",
+  "tags": [
+   "binary search",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc04643": {
+  "name": "Minimal string",
+  "tags": [
+   "data structures",
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "ctdl",
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc04696": {
+  "name": "Buying a TV Set",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04697": {
+  "name": "Make a triangle!",
+  "tags": [
+   "brute force",
+   "geometry",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc04701": {
+  "name": "Serval and Parenthesis Sequence",
+  "tags": [
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc04702": {
+  "name": "Catch Overflow!",
+  "tags": [
+   "data structures",
+   "expression parsing",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "mang"
+  ]
+ },
+ "cc04709": {
+  "name": "cAPS lOCK",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "mang"
+  ]
+ },
+ "cc04725": {
+  "name": "Polo the Penguin and Strings",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc04728": {
+  "name": "Warehouse",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04734": {
+  "name": "Sleuth",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc04736": {
+  "name": "Presents",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04740": {
+  "name": "Bulls and Cows",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc04741": {
+  "name": "Little Artem and Presents",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04743": {
+  "name": "Sonya and Queries",
+  "tags": [
+   "data structures",
+   "implementation"
+  ],
+  "topics": [
+   "ctdl",
+   "mang"
+  ]
+ },
+ "cc04748": {
+  "name": "Restaurant Tables",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04749": {
+  "name": "Magical Array",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04751": {
+  "name": "Alarm Clock",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc04800": {
+  "name": "Equalize",
+  "tags": [
+   "dp",
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc04808": {
+  "name": "Uniqueness",
+  "tags": [
+   "binary search",
+   "brute force",
+   "implementation",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "quaylui",
+   "haicontro",
+   "mang"
+  ]
+ },
+ "cc04811": {
+  "name": "Long Beautiful Integer",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau",
+   "mang"
+  ]
+ },
+ "cc04834": {
+  "name": "Pacifist frogs",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04840": {
+  "name": "Toy Cars",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc04842": {
+  "name": "2Char",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc04844": {
+  "name": "Island Puzzle",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04848": {
+  "name": "Delete Them",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04855": {
+  "name": "Beautiful Divisors",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc04859": {
+  "name": "Bracket Sequences Concatenation Problem",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04904": {
+  "name": "Non-Coprime Partition",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04911": {
+  "name": "Present from Lena",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04912": {
+  "name": "Paint the Numbers",
+  "tags": [
+   "greedy",
+   "implementation",
+   "math"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc",
+   "coban"
+  ]
+ },
+ "cc04918": {
+  "name": "Construct the String",
+  "tags": [
+   "constructive algorithms"
+  ],
+  "topics": []
+ },
+ "cc04919": {
+  "name": "Game With Array",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04926": {
+  "name": "AND 0, Sum Big",
+  "tags": [
+   "bitmasks",
+   "combinatorics",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "tohop",
+   "sohoc"
+  ]
+ },
+ "cc04928": {
+  "name": "Chores",
+  "tags": [
+   "sortings"
+  ],
+  "topics": [
+   "sapxep"
+  ]
+ },
+ "cc04933": {
+  "name": "Find Marble",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04934": {
+  "name": "Codeforces World Finals",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04943": {
+  "name": "bHTML Tables Analisys",
+  "tags": [
+   "expression parsing"
+  ],
+  "topics": []
+ },
+ "cc04947": {
+  "name": "Comparing Two Long Integers",
+  "tags": [
+   "implementation",
+   "strings"
+  ],
+  "topics": [
+   "xau",
+   "coban"
+  ]
+ },
+ "cc04948": {
+  "name": "Island Puzzle",
+  "tags": [
+   "constructive algorithms",
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc04949": {
+  "name": "Complicated GCD",
+  "tags": [
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04951": {
+  "name": "Magic Odd Square",
+  "tags": [
+   "constructive algorithms",
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04952": {
+  "name": "Socks",
+  "tags": [
+   "dfs and similar",
+   "dsu",
+   "graphs",
+   "greedy"
+  ],
+  "topics": [
+   "dothi",
+   "ctdl",
+   "thamlam"
+  ]
+ },
+ "cc04955": {
+  "name": "Valued Keys",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "strings"
+  ],
+  "topics": [
+   "thamlam",
+   "xau"
+  ]
+ },
+ "cc04962": {
+  "name": "Messages",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc04963": {
+  "name": "Candies",
+  "tags": [
+   "binary search",
+   "implementation"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "mang"
+  ]
+ },
+ "cc05011": {
+  "name": "Diverse Garland",
+  "tags": [
+   "constructive algorithms",
+   "dp",
+   "greedy"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam"
+  ]
+ },
+ "cc05021": {
+  "name": "Unusual Competitions",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc05032": {
+  "name": "Trading Business",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc05042": {
+  "name": "Long Path",
+  "tags": [
+   "dp",
+   "implementation"
+  ],
+  "topics": [
+   "qhd",
+   "mang"
+  ]
+ },
+ "cc05058": {
+  "name": "Anton and Classes",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc05066": {
+  "name": "Letters",
+  "tags": [
+   "binary search",
+   "implementation",
+   "two pointers"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "haicontro",
+   "mang"
+  ]
+ },
+ "cc05067": {
+  "name": "Cutting",
+  "tags": [
+   "dp",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc05113": {
+  "name": "Metro",
+  "tags": [
+   "graphs"
+  ],
+  "topics": [
+   "dothi"
+  ]
+ },
+ "cc05114": {
+  "name": "Disturbed People",
+  "tags": [
+   "greedy"
+  ],
+  "topics": [
+   "thamlam"
+  ]
+ },
+ "cc05119": {
+  "name": "Exam in BerSU (easy version)",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc05126": {
+  "name": "Dreamoon and Ranking Collection",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc05127": {
+  "name": "Orac and Factors",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc05132": {
+  "name": "Lucky Conversion",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "mang"
+  ]
+ },
+ "cc05144": {
+  "name": "Sale",
+  "tags": [
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "thamlam",
+   "sapxep"
+  ]
+ },
+ "cc05152": {
+  "name": "Autocomplete",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc05168": {
+  "name": "Nearest Minimums",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc05216": {
+  "name": "Creating the Contest",
+  "tags": [
+   "dp",
+   "greedy",
+   "math"
+  ],
+  "topics": [
+   "qhd",
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc05217": {
+  "name": "Blackjack",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc05222": {
+  "name": "Zoning Restrictions Again",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "coban"
+  ]
+ },
+ "cc05224": {
+  "name": "Hotelier",
+  "tags": [
+   "brute force",
+   "data structures",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "ctdl",
+   "coban"
+  ]
+ },
+ "cc05233": {
+  "name": "LCM Problem",
+  "tags": [
+   "constructive algorithms",
+   "greedy",
+   "math",
+   "number theory"
+  ],
+  "topics": [
+   "thamlam",
+   "sohoc"
+  ]
+ },
+ "cc05249": {
+  "name": "Valera and Plates",
+  "tags": [
+   "greedy",
+   "implementation"
+  ],
+  "topics": [
+   "thamlam",
+   "coban"
+  ]
+ },
+ "cc05251": {
+  "name": "Data Recovery",
+  "tags": [
+   "implementation"
+  ],
+  "topics": [
+   "mang"
+  ]
+ },
+ "cc05323": {
+  "name": "Lucky Sum of Digits",
+  "tags": [
+   "brute force",
+   "implementation"
+  ],
+  "topics": [
+   "quaylui",
+   "mang"
+  ]
+ },
+ "cc05327": {
+  "name": "Stickers and Toys",
+  "tags": [
+   "math"
+  ],
+  "topics": [
+   "sohoc"
+  ]
+ },
+ "cc05337": {
+  "name": "Boboniu Likes to Color Balls",
+  "tags": [
+   "brute force",
+   "math"
+  ],
+  "topics": [
+   "quaylui",
+   "sohoc"
+  ]
+ },
+ "cc05338": {
+  "name": "Sage's Birthday (easy version)",
+  "tags": [
+   "binary search",
+   "constructive algorithms",
+   "greedy",
+   "sortings"
+  ],
+  "topics": [
+   "chatnhiphan",
+   "thamlam",
+   "sapxep"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{% set layout = 'no_wrapper' %}
+{% extends "base.html" %}
+{% block title_row %}{% endblock %}
+{% block title_ruler %}{% endblock %}
+{% from "chude/components/page_header.html" import page_header %}
+{% from "chude/components/filter_bar.html" import filter_bar %}
+{% from "chude/components/card_section.html" import card_section %}
+{% from "chude/components/empty_state.html" import empty_state %}
+
+{% block body %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="{{ static('chude.css') }}?v=6">
+
+<div class="bk-page">
+  {{ page_header("📖", t.page_title, t.page_sub,
+                 login_link=("" if logged_in else t.login_link), login_rest=t.login_rest) }}
+
+  {% set tabs = [{"key": "all", "label": t.all, "count": total}] %}
+  {% for s in stages %}{% set _ = tabs.append({"key": s.key, "label": s.short, "count": s.cards|length}) %}{% endfor %}
+  {{ filter_bar(tabs, t.search) }}
+
+  {% for s in stages %}{{ card_section(s, t, show_progress=logged_in) }}{% endfor %}
+
+  {{ empty_state(t.empty) }}
+</div>
+
+<script src="{{ static('chude.js') }}?v=6"></script>
+{% endblock %}
