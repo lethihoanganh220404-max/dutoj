@@ -249,6 +249,14 @@ urlpatterns = [
     re_path(r"^ai/", include("ai_assistant.urls")),
     re_path("", include("pagedown.urls")),
     re_path(
+        r"^lo-trinh/$",
+        TitledTemplateView.as_view(
+            template_name="practice/lotrinh.html",
+            title=_("C++ Roadmap"),
+        ),
+        name="lotrinh_index",
+    ),
+    re_path(
         r"^basics/$",
         TitledTemplateView.as_view(
             template_name="practice/basics.html",

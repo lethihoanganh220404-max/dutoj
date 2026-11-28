@@ -4,36 +4,61 @@
 
 {% block body %}
 <style>
+  .bk-page {
+    --bk-primary: #075794;
+    --bk-primary-hover: #054471;
+    --bk-badge-bg: #e0f2fe;
+    --bk-badge-text: #0369a1;
+    --bk-surface: #ffffff;
+    --bk-chip-bg: #f1f5f9;
+    --bk-border: #e5e7eb;
+    --bk-title: #111827;
+    --bk-text: #1f2937;
+    --bk-muted: #6b7280;
+    --bk-radius: 12px;
+    --bk-shadow: 0 1px 2px rgba(15, 23, 42, .06);
+    --bk-shadow-hover: 0 8px 20px rgba(15, 23, 42, .08);
+    color: var(--bk-text);
+  }
+  .bk-page h2 {
+    font-size: 2.1rem; font-weight: 800; color: var(--bk-title);
+    letter-spacing: -.01em; margin: 0 0 10px;
+  }
+  .bk-sub { color: var(--bk-muted); font-size: 1.04rem; margin: 0 0 22px; }
   .luoi-chu-de {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 14px;
-    margin-top: 12px;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 18px;
   }
   .the-chu-de {
-    display: block;
-    padding: 16px 18px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    text-decoration: none;
-    transition: border-color .15s, transform .15s;
+    display: flex; flex-direction: column;
+    background: var(--bk-surface);
+    border: 1px solid var(--bk-border);
+    border-radius: var(--bk-radius);
+    padding: 22px 22px 18px;
+    box-shadow: var(--bk-shadow);
+    text-decoration: none !important;
+    transition: box-shadow .15s, border-color .15s, transform .15s;
   }
   .the-chu-de:hover {
-    border-color: #c0392b;
+    box-shadow: var(--bk-shadow-hover);
+    border-color: #d1d5db;
     transform: translateY(-2px);
   }
   .ten-chu-de {
-    font-size: 1.05em;
-    font-weight: 600;
-    margin-bottom: 4px;
+    font-size: 1.22rem; font-weight: 700;
+    color: var(--bk-title); margin-bottom: 10px;
   }
   .so-bai-chu-de {
-    font-size: .9em;
-    opacity: .7;
+    display: inline-block; align-self: flex-start;
+    font-weight: 600; font-size: .86rem;
+    padding: 3px 9px; border-radius: 5px;
+    background: var(--bk-badge-bg); color: var(--bk-badge-text);
   }
 </style>
 
-<p>{{ _('Chọn một chủ đề để xem các bài tập thuộc chủ đề đó.') }}</p>
+<div class="bk-page">
+<p class="bk-sub">{{ _('Chọn một chủ đề để xem các bài tập thuộc chủ đề đó.') }}</p>
 
 <div class="luoi-chu-de">
   {% for ct in danh_sach %}
@@ -42,5 +67,6 @@
       <div class="so-bai-chu-de">{{ ct.so_bai }} {{ _('bài') }}</div>
     </a>
   {% endfor %}
+</div>
 </div>
 {% endblock %}

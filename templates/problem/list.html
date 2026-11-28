@@ -5,6 +5,24 @@
 
 {% set has_hidden_subtasks = show_contest_mode and request.participation.contest.format.has_hidden_subtasks %}
 
+{% block media %}
+{{ super() }}
+<style>
+  /* Bang bai tap: bo vien doc, nhe hang, doi mau tieu de */
+  #problem-table thead th,
+  #problem-table thead th a { background: #075794 !important; color: #fff !important; }
+  #problem-table thead th { border: 0 !important; padding: 11px 10px !important;
+                            font-weight: 600 !important; }
+  #problem-table td { border-left: 0 !important; border-right: 0 !important;
+                      border-bottom: 1px solid #eef0f3 !important;
+                      padding: 9px 10px !important; }
+  #problem-table tbody tr:hover { background: #f5f8fb !important; }
+  #problem-table { border: 1px solid #e5e7eb !important; border-radius: 10px !important;
+                   overflow: hidden !important; border-collapse: separate !important;
+                   border-spacing: 0 !important; }
+</style>
+{% endblock %}
+
 {% block middle_content %}
   {% if not show_contest_mode %}
     <button id="problem-filter-toggle" type="button" class="action-btn outlined"
