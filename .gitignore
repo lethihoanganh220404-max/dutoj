@@ -60,4 +60,5 @@ data.json
 data_intro.json
 *.cses-backup
 cuu-tu-server/
-*.sql
+saoluu*.sql
+*.sql.gz
