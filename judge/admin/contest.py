@@ -184,9 +184,12 @@ class ContestForm(ModelForm):
 
     def clean(self):
         cleaned_data = super(ContestForm, self).clean()
-        cleaned_data["banned_users"].filter(
-            current_contest__contest=self.instance
-        ).update(current_contest=None)
+        # Kỳ thi mới (chưa lưu) chưa có ai tham gia nên không cần gỡ người bị cấm.
+        if self.instance and self.instance.pk and cleaned_data.get("banned_users") is not None:
+            cleaned_data["banned_users"].filter(
+                current_contest__contest=self.instance
+            ).update(current_contest=None)
+        return cleaned_data
 
     class Meta:
         widgets = {

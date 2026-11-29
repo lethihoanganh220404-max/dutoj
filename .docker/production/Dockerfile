@@ -46,7 +46,7 @@ RUN sass resources:sass_processed --no-source-map --style=expanded --quiet && \
         sass_processed/ranks.css \
         --use autoprefixer -d resources --no-map
 
-RUN pip3 install --no-cache-dir tzdata
+RUN pip3 install --no-cache-dir tzdata docker
 
 EXPOSE 8001
 
